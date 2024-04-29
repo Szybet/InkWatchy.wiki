@@ -1,5 +1,5 @@
 ### Operating the watchface
-Look at the video, you will figure out the rest. You can configure modules in `config.h` obviously
+Look at the video, you will figure out the rest. You can configure watchface modules (the thing at the bottom) in `config.h` obviously
 
 [Kooha-2024-04-29-22-38-18.webm](https://github.com/Szybet/InkWatchy/assets/53944559/ef565b8c-5368-4eef-bdff-98cb2a7d4ace)
 
