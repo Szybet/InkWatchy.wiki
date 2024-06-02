@@ -1,0 +1,35 @@
+1. Grab a firmware
+   - Recent, **experimental one** from actions:
+     <details> 
+     <summary>Explanation video</summary>
+
+     [Kooha-2024-06-02-22-57-46.webm](https://github.com/Szybet/InkWatchy/assets/53944559/1bcfaf32-1e1e-4363-90f8-59bf4f6081fd)
+
+     </details>
+
+   - From official releases, probably less experimental ;)
+       - https://github.com/Szybet/InkWatchy/releases
+2. Notes
+   - You need a 4Mb binary file. If it's zipped in any way, unzip it
+   - Watchy sometimes (most often...) doesn't work with USB 3.0. You need a true 2.0 (or less, 1.1, 1.0) port or hub.
+   - Make sure your user has access to serial devices
+      - On linux, you may need to add your user to `dialout` or `uucp` groups and reboot
+3. Flash
+   - Easiest way, using webserial
+      - You need a chromium based browser: Google chrome, chromium, brave etc.
+      - Depending on what website you use, remember one thing: the offset is `0x00000`, there is only one file to upload
+      - After flashing, you may need to refresh the page, reconnect (maybe in log mode this time) and reset the device yourself
+      - Here are the links, I had more success with adafruit website, but sometimes nothing worked. If so, go to the esptool method.
+          - https://adafruit.github.io/Adafruit_WebSerial_ESPTool/
+          - https://github.com/espressif/esptool-js
+   - Esptool
+      - Download esptool
+          - On linux, download it from your distro repositories
+          - Standalone binaries, download for your platform and extract it https://github.com/espressif/esptool/releases
+          - Or those instructions: https://docs.espressif.com/projects/esptool/en/latest/esp32/installation.html#installation
+      - Launch it (terminal) - the program binary should be in the same directory for this example:
+```
+esptool.py write_flash 0x00000 demo-program.bin
+```
+
+Now you should have a working demo. You may be unable to connect to wifi because [It requires recompilation for now](https://github.com/Szybet/InkWatchy/wiki/Basic-functionality#wifi-setup). The password for the vault is `1`
