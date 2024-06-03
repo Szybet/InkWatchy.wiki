@@ -21,13 +21,16 @@
 
 `imagemagick`, `esptool`, `mklittlefs` will be installed on the first run
 
-2. Run this command: `cd resources/tools/other/ && ./easySetup`. It's a smaller version of `demoMaker.sh`. It will setup everything what's needed. It will select the `min` environment. If you want to tinker with the env (you shouldn't probably):
-    - Read `platformio.ini` (Do **not** edit it) and choose your env. Don't use the default one for reasons. You propably want to select the `min` one. Remember to do that too if you use platformio on the terminal. Select the platformio env before running `generate.sh`. If you are not using vscode, you will need to set `PLATFORMIO_ENV_NAME` as I can't detect it without vscode. You will be prompted for that anyway
+2. Run this command: `./resources/tools/other/easySetup.sh`. It's a smaller version of `demoMaker.sh`. It will setup everything what's needed. It will select the `min` environment. If you use vscode not the cli for platformio, or want to tinker with the env (you shouldn't probably):
+    - Read `platformio.ini` (Do **not** edit it) and choose your env. Don't use the default one for reasons. You propably want to select the `min` one. Remember to do that too if you use platformio on the terminal. Select the platformio env before running `generate.sh`. If you are not using vscode, you will need to set `PLATFORMIO_ENV_NAME` as I can't detect it without vscode. You will be prompted for that anyway. If you choose a different env than `min` then you will need to replicate the steps run in `easySetup.sh` but for your own configuration.
 
-        In vscode it's on the bottom toolbar
+        In vscode the selector is on the bottom toolbar
 
         ![image](https://github.com/Szybet/InkWatchy/assets/53944559/4e355735-b527-441a-8bef-5b03853a241e)
-3. After running `generate.sh`, it will create your personal config files. After that you can adjust values in `config.h` and `confidential.h` (in `src/defines/` directory) to your needs. **DO NOT EDIT ANYTHING IN TEMPLATES DIRECTORY. IT WILL DO NOTHING :(** 
+
+3. The previous step will create your personal config files. You can now adjust values in `config.h` and `confidential.h` (in `src/defines/` directory) to your needs. **DO NOT EDIT ANYTHING IN TEMPLATES DIRECTORY**
    - DEBUG and various other debugging options are helpfull to debug things but eat battery. On the final compilation disable them
    - To enable all bitcoin data, you need a coinlib api key. If you can't create an account there because of no verification email, just create an account directly with google. I have already emailed them about the issue. If no api key is supplied, It will only show the block clock.
-4. For further details and for usage instructions, go to the [wiki](https://github.com/Szybet/InkWatchy/wiki)
+   - That's the place to enable book, vault features and all others.
+
+Now continue to other wiki pages for further guidance or contact me directly for questions
