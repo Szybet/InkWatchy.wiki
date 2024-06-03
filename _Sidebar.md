@@ -1,10 +1,10 @@
-### Basic
-  * [Home](./Home)
-  * [Trying out the demo firmware](./Trying-out-the-demo-firmware)
-  * [Basic functionality](./Basic-functionality)
-  * [Q&A](./Q&A)
-### Advanced
-  * [Compiling and Adjusting the firmware](./Compiling-and-Adjusting-the-firmware)
-  * [Troubleshooting](./Troubleshooting)
-  * [Updating the firmware](./Updating-the-firmware)
-  * [For developers](./For-developers)
+## Basic
+  * ### [Home](./Home)
+  * ### [Trying out the demo firmware](./Trying-out-the-demo-firmware)
+  * ### [Basic functionality](./Basic-functionality)
+  * ### [Q&A](./Q&A)
+## Advanced
+  * ### [Compiling and Adjusting the firmware](./Compiling-and-Adjusting-the-firmware)
+  * ### [Troubleshooting](./Troubleshooting)
+  * ### [Updating the firmware](./Updating-the-firmware)
+  * ### [For developers](./For-developers)
