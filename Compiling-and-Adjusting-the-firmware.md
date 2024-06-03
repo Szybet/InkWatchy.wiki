@@ -1,3 +1,7 @@
+## Just before you start...
+- In [Q&A](https://github.com/Szybet/InkWatchy/wiki/Q&A) I explained why this process is so complicated. If you want you can just use the demo binary.
+- As noted in the readme, if all of this is too much for you I can manage your personal firmware for some small donation
+
 ## Note for windows users:
 - [Stop using windows, microsoft will spy on you even more because of the AI thing. Go linux. Love the penguin.](https://news.itsfoss.com/microsoft-windows-creepy-ai-move/)
 - Skip all the "resources" thing, It's not supported on windows. Instead grab a release firmware "demo" flash it, then get the "used" source and copy it's resources folder into your folder. Then go to `src/defines/templates` and copy all files like that: `gifnoc-template.h` to `src/defines/` as `config.h`. Then you can just use platformio to upload your firmware but the things you can adjust are limited.
