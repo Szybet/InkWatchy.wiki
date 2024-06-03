@@ -1,6 +1,5 @@
-Welcome to the InkWatchy wiki!
+<p align="center">Welcome to the InkWatchy wiki!</p>
 
-Look to the right :D
+<p align="center">Look to the right :D</p>
 
-<img align="right" src="https://github.com/Szybet/InkWatchy/assets/53944559/3d81943a-3f60-4320-8d8e-59c27c55190c">
-
+<img align="right" src="https://github.com/Szybet/InkWatchy/assets/53944559/67df27a4-0dbc-40f8-aa81-8fd9c56cb4cf">
