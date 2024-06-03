@@ -2,9 +2,6 @@
 - [Stop using windows, microsoft will spy on you even more because of the AI thing. Go linux. Love the penguin.](https://news.itsfoss.com/microsoft-windows-creepy-ai-move/)
 - Skip all the "resources" thing, It's not supported on windows. Instead grab a release firmware "demo" flash it, then get the "used" source and copy it's resources folder into your folder. Then go to `src/defines/templates` and copy all files like that: `gifnoc-template.h` to `src/defines/` as `config.h`. Then you can just use platformio to upload your firmware but the things you can adjust are limited.
 
-## Overall notes
-- Depending on your configuration
-
 # Compiling
 1. Install dependencies. For now only for debian based systems you will be prompted to install them automatically. You need to make sure you have those thing:
 - `wget` command
@@ -18,6 +15,7 @@
 - `build-essential` - `g++` and `gcc` commands
 - `automake` - GNU Automake
 - `pio` command - platformio installed in the system globally.
+- `dialog` command
 
 `imagemagick`, `esptool`, `mklittlefs` will be installed on the first run
 
@@ -32,5 +30,12 @@
    - DEBUG and various other debugging options are helpfull to debug things but eat battery. On the final compilation disable them
    - To enable all bitcoin data, you need a coinlib api key. If you can't create an account there because of no verification email, just create an account directly with google. I have already emailed them about the issue. If no api key is supplied, It will only show the block clock.
    - That's the place to enable book, vault features and all others.
+4. You can now upload your firmware. If something doesn't work, read the Notes in the [demo firmware wiki](https://github.com/Szybet/InkWatchy/wiki/Trying-out-the-demo-firmware)
+5. You will need to reupload your littlefs because the partition table is generated dynamically to adjust memory usage. To do that there are "tasks"
+- In vscode install this extenstion: `actboy168.tasks` and the resources button is what interests you the most.
+- In cli you can launch the tasks directly like that: `resources/tools/other/tasks/taskerResources.sh`
+
+## Overall notes
+- Depending on your changed configuration, if platformio complains that the app is too big go to `resources/tools/fs/templates` and copy `snoititrap-template.csv` as `resources/tools/fs/in/partitions.csv`. Now it should compile. After that run `generatePartTable.py` just like `easySetup.sh` does it
 
 Now continue to other wiki pages for further guidance or contact me directly for questions
