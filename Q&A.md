@@ -1,7 +1,2 @@
-## Why is InkWatchy uploading for a minute or even more?
-A couple of reasons:
-- InkWatchy compared to other firmwares is big, probably. I use a lot of custom fonts and images
-- Size of your InkWatchy may be different from mine. Features like book or vault can take a lot of space.
-- I use `board_build.partitions = huge_app.csv` to be able to upload a full book for example. It may be possible that we simply need to overwrite all that space, so even if your flash size usage is small, the upload speed is still big. To fix this, if you use a lot less of flash space, choose a partition table from [here](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions) and overwrite the option. Maybe `no_ota.csv` will be fine? you need to look at Type app size and match with yours
-- I include everything via `defines.h`. To my understanding of C, it should just make the compilation a bit longer, not the binary size. If it's not like that, then please inform me. TLDR: maybe design issue which makes InkWatchy big for no reason. The code looks good though
-- the `upload_speed` is set to `115200`. in `platformio.ini` I have listed all the baud rates available, feel free to change to something higher. For me it was just unreliable. `921600` is the fastest one
+## Why is the compiling process so complicated compared to other firmwares?
+InkWatchy solves an important problem with all watchy firmwares. The final firmware is hard to maintain because images, fonts etc. are stored as binary data and most often with no source to them. I generate everything dynamically, editing a font is as easy as replacing a .ttf file, modifying an image is just editing an .png file. Secondly, I put those resources into LittleFS which means they are seperated from the program. This improved upload speeds as you are not uploading the same resources all the time.
