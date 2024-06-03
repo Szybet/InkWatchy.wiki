@@ -1,3 +1,4 @@
+## Basic
   * [Home](./Home)
   * [Trying out the demo firmware](./Trying-out-the-demo-firmware)
   * [Basic functionality](./Basic-functionality)
