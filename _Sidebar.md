@@ -1,7 +1,6 @@
   * [Home](./Home)
   * [Trying out the demo firmware](./Trying-out-the-demo-firmware)
-  * 
-    * [functionality](./Basic-functionality)
+  * [Basic functionality](./Basic-functionality)
   * [Q&A](./Q&A)
 
 
