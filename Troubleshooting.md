@@ -13,3 +13,6 @@
 
 ### Wifi not working?
 Maybe your NVS is corrupted?: `esptool.py erase_flash` and re-upload your firmware
+
+### Other weird issue? `ESP_RST_INT_WDT`?
+`esptool.py erase_flash` and re-upload your firmware. Maybe will help.
