@@ -32,4 +32,7 @@
 esptool.py write_flash 0x00000 demo-program.bin
 ```
 
-Now you should have a working demo. You need to create a hotspot with SSID `hotspot` and password `12345678` to sync the time in the demo. It can't be changed because [It requires recompilation for now](https://github.com/Szybet/InkWatchy/wiki/Basic-functionality#wifi-setup). The password for the vault is `1`
+Now you should have a working demo. Further notes:
+- You need to create a hotspot with SSID `hotspot` and password `12345678` to sync the time in the demo. It can't be changed because [It requires recompilation for now](https://github.com/Szybet/InkWatchy/wiki/Basic-functionality#wifi-setup). 
+- The password for the vault is `1`
+- The first boot may be a bit slower
