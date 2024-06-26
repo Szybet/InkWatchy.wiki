@@ -20,6 +20,7 @@
 - `automake` - GNU Automake
 - `pio` command - platformio installed in the system globally.
 - `dialog` command
+- `ninja` build system, probably `ninja-build`
 
 `imagemagick`, `esptool`, `mklittlefs` will be installed on the first run
 
