@@ -11,6 +11,7 @@
 2. Install Microsoft visual studio code, and in it the [devcontainer](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension.
 3. Open the repo in vscode and reoplen in as a devcontainer, you can do that as you will be prompted or go to view -> command pallete -> and type reopen as devcontainer. This step will install all needed dependencies.
 4. Click the "Compile" button that appeared on the taskbar on the bottom. Then the "First build" button. It will setup everything and built it, after that you can use the provided platformio buttons / functions.
+   - Don't worry about errors, warnings. There is a pre step that uses ninja to prepare esp idf things, it will fail by design but it will provide further files for the build. The compile command runs 2 times for that reason. TLDR: don't worry until it stops and there is an error at the end. If you are a wizard and want to help me fix this behavior, you know what to do.
 
 Now continue to other wiki pages for further guidance or contact me directly for questions
 
