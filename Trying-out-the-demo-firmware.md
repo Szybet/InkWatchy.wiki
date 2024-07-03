@@ -1,3 +1,7 @@
+### As I don't have a watchy v3 I'm unable to create demo images (and test them) so creating them is pointless, you need to compile for the v3 yourself
+
+This is for the watchy v2
+
 1. Grab a firmware
    - Recent, **experimental one** from actions:
      <details> 
