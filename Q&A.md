@@ -7,6 +7,6 @@ If you don't want to use vscode / docker you are basically on your own, you can 
 - Because of platformio being stupid, purge your `~/.platformio` folder before opening the repo
 - Look at the dockerfile at what you need to install (Also, at what version of those packages you need), at devcontainer.json what to emulate yourself
 
-### If you feel like contacting me and complaining about the docker / vscode thing
+# If you feel like contacting me and complaining about the docker / vscode thing
 - I won't support your 32404498 distros and then match all the packages version, Previous inkwatchy versions did that and it was pain, I have better things to do. You can add support for it as I mentioned, but I won't do it
 - If you say that the requirements are a lot and bloat or smth and it should minimal, go use your default watchy software, I already explained this point above somewhere
