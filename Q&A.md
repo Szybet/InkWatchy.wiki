@@ -6,6 +6,7 @@ If you don't want to use vscode / docker you are basically on your own, you can 
 - If you are ok with docker but not with vscode, just look at devcontainer and adjust your docker run command (use the same dockerfile) then install platformio cli in the container
 - Because of platformio being stupid, purge your `~/.platformio` folder before opening the repo
 - Look at the dockerfile at what you need to install (Also, at what version of those packages you need), at devcontainer.json what to emulate yourself
+- Look also at packages.sh script of what he does with esp idf, he installs it to your home directory
 
 # If you feel like contacting me and complaining about the docker / vscode thing
 - I won't support your 32404498 distros and then match all the packages version, Previous inkwatchy versions did that and it was pain, I have better things to do. You can add support for it as I mentioned, but I won't do it
