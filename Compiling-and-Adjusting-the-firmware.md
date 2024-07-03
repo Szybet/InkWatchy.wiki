@@ -1,20 +1,25 @@
 ## Just before you start...
 - In [Q&A](https://github.com/Szybet/InkWatchy/wiki/Q&A) I explained why this process is so complicated. If you want you can just use the demo binary.
 - As noted in the readme, if all of this is too much for you I can manage your personal firmware for a small coffe
+- the Q&A contains some answers regarding other compilation methods (no vscode, no docker), and other answers
 
 ## Note for windows users:
 - [Stop using windows, microsoft will spy on you even more because of the AI thing. Go linux. Love the penguin.](https://news.itsfoss.com/microsoft-windows-creepy-ai-move/)
-- Skip all the "resources" thing, It's not supported on windows. Instead grab a release firmware "demo" flash it, then get the "used" source and copy it's resources folder into your folder. Then go to `src/defines/templates` and copy all files like that: `gifnoc-template.h` to `src/defines/` as `config.h`. Then you can just use platformio to upload your firmware but the things you can adjust are limited. This should in theory work, but not tested. If you want to work on it, please contact me
+- You can compile it in the devcontainer but you can't flash it, you could figure out an external script with esptool to flash everything what's needed, but this work needs to be done and I don't have windows
 
 # Compiling
 1. Make sure you have [docker](https://docs.docker.com/engine/install/) installed and running on your system
-2. Install Microsoft visual studio code, and in it the [devcontainer](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension.
-3. Open the repo in vscode and reoplen in as a devcontainer, you can do that as you will be prompted or go to view -> command pallete -> and type reopen as devcontainer. This step will install all needed dependencies.
-4. Click the "Compile" button that appeared on the taskbar on the bottom. Then the "First build" button. It will setup everything and built it, after that you can use the provided platformio buttons / functions.
+   - And docker buildx
+2. Install **Microsoft** visual studio code, and in it the [devcontainer](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension.
+3. Open the repo in vscode and re-open in as a devcontainer, you can do that as you will be prompted or go to view -> command pallete -> and type reopen as devcontainer. This step will install all needed dependencies.
+   - If nothing appears on the taskbar bellow (There should be colorful buttons from me and some icons from platformio), make sure vscode extensions are installed, the list is in `.devcontainer/devcontainer.json`. It can take a while to install them, or you need to trigger it yourself
+4. Select your platformio environment for your device, like that:
+
+![image](https://github.com/Szybet/InkWatchy/assets/53944559/1bdb9dae-6f0d-4f51-bb21-b1676033bb37)
+
+5. Click the purple "Compile" button (not the one from platformio) that appeared on the taskbar on the bottom. Then the "First build" button. It will setup everything and built it, after that you can use the provided platformio buttons / functions.
    - Don't worry about errors, warnings. There is a pre step that uses ninja to prepare esp idf things, it will fail by design but it will provide further files for the build. The compile command runs 2 times for that reason. TLDR: don't worry until it stops and there is an error at the end. If you are a wizard and want to help me fix this behavior, you know what to do.
+   - Don't worry about platformio not being able to configure or something, platformio is stupid
+6. Now you can't use platformio buttons, like flash and monitor. Check out my custom buttons for other things you may need (like flashing the littlefs filesystem with your resources, updating resources themself)
 
 Now continue to other wiki pages for further guidance or contact me directly for questions
-
-If you don't want to use vscode / docker you are basically on your own, you can ask me for directions, or make pull request for supporting this way of life... Some notes for you:
-- Because of platformio being stupid, purge your `~/.platformio` folder before opening the repo
-- Look at the dockerfile at what you need to install
