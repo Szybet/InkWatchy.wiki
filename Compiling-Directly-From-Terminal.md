@@ -4,12 +4,15 @@
   
   *If you previously had Docker-Desktop installed, PLEASE prune all the config files of both it and Docker completely.  It WILL screw things up if you don't.  Also, make sure Docker-Desktop is NOT your defaulted use of Docker, as it WILL change itself to default if installed, and keep it there even after uninstalling.*
   
+  ***NOTE: Podman works as a drop-in replacement for Docker, make sure you have both*** `podman podman-docker` ***installed before attempting to compile.  Tested and confirmed working as of July 2024***
   ___
   ## Known Prerequisites
   
  > `git, docker, docker-buildx`
   
   Make sure docker service is started before beginning. Please have these preinstalled before continuing on.  There will be specific differences in compiling for Watchy v3s that will be listed later.
+  
+  **NOTE**: Another possible necessary prerequisite, depending on your user profile permissions or if you're using Podman instead of Docker, is also having `99-platformio-udev.rules` installed.  More details are at https://docs.platformio.org/en/latest/core/installation/udev-rules.html
   
   ___
   ## Git Cloning InkWatchy Repository
@@ -64,7 +67,7 @@ Change your current directory with this command:
 
 This is where the fun of compiling the actual firmware begins...  
   
-  *** NOTE: Watchy V3 owners may have to do this step, `echo Watchy_3 > /tmp/inkwatchy_env` , to get a properly compiled firmware for your device.  A fix may be implemented for this soon ***
+  **NOTE: Watchy V3 owners may have to do this step,** `echo Watchy_3 > /tmp/inkwatchy_env` , **to get a properly compiled firmware for your device.  A fix may be implemented for this soon**
   
   ____
   ## Compiling and Setup of InkWatchy Firmware
@@ -81,13 +84,13 @@ This is where the fun of compiling the actual firmware begins...
   
   You should find yourself at this screen below.
   
+ 
   
-![Screenshot_20240718_213513](https://github.com/user-attachments/assets/4e6addd6-b519-4fae-9e08-b8c3232a2883)
-
+  ![](../../../tmp/Spectacle.mICcPW/Screenshot_20240718_213513.png)
   
-Select `2 First build` and `OK` to continue.
+ Select `2 First build` and `OK` to continue.
 
-***NOTE: When firmware has finished compiling, you can (and should) change some of the settings in [$InkWatchy]/src/defines/config.h and [$InkWatchy]/src/defines/confidential.h to suit your needs with Wifi, timezones, sleep timeout, etc. ***
+**NOTE: When firmware has finished compiling, you can (and should) change some of the settings in** `[$InkWatchy]/src/defines/config.h` **and** `[$InkWatchy]/src/defines/confidential.h` **to suit your needs with Wifi, timezones, sleep timeout, etc.**
 
 If recompiling is needed (after adjusting settings mentioned above), do this at 
 
@@ -106,6 +109,6 @@ Inside the Docker shell instance, run
 >`pio run -t uploud -e Watchy_3` (for Watchy v3 owners)
 
 
-Even though there should be failsafes to keep the device from turning into an absolute brick, there's some good practices you should adhere to.  Such as this one -- **DO NOT REMOVE YOUR DEVICE FROM USB OR MESS WITH IT WHILE FLASHING FIRMWARE!**
+Even though there should be failsafes to keep the device from turning into an absolute brick, there's some good practices you should adhere to.  Such as this one -- ***DO NOT REMOVE YOUR DEVICE FROM USB OR MESS WITH IT WHILE FLASHING FIRMWARE!***
 
 After your device has received the firmware, reset it by holding both top two buttons again (Back and Up) for 5 seconds, this time releasing the Up button (the one on the right) before releasing the Back button.  Your device should show a new screen from your InkWatchy firmware you just flashed.  Enjoy, and you're welcome.
