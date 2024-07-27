@@ -9,14 +9,14 @@
 
      </details>
 2. Notes
-   - You need a 4Mb binary file. If it's zipped in any way, unzip it
-   - Watchy sometimes (most often...) doesn't work with USB 3.0. You need a true 2.0 (or less, 1.1, 1.0) port or hub.
+   - You need a 4Mb binary file for the watchy v2 and 8Mb for the watchy v3. If it's zipped in any way, unzip it
+   - Watchy 2.0 sometimes (most often...) doesn't work with USB 3.0. You need a true 2.0 (or less, 1.1, 1.0) port or hub.
    - Make sure your user has access to serial devices
       - On linux, you may need to add your user to `dialout` or `uucp` groups and reboot
 3. Flash
    - Easiest way, using webserial
       - You need a chromium based browser: Google chrome, chromium, brave etc.
-      - Select the device, on linux those will be `ttyACM` or `ttyUSB` never `ttyS`. On linux you also need to be in the proper user group, `uucp` or `dialout` for this to work
+      - Select the device, on linux those will be `ttyACM` or `ttyUSB` never `ttyS`.
       - Depending on what website you use, remember one thing: the offset is `0x00000`, there is only one file to upload
       - After flashing, you may need to refresh the page, reconnect (maybe in log mode this time) and reset the device yourself
       - Here are the links, I had more success with adafruit website, but sometimes nothing worked. If so, go to the esptool method.
