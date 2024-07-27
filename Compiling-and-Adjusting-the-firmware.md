@@ -12,7 +12,7 @@
    - **Do not use docker desktop, ever.** Use the regular docker engine via the terminal
    - And docker buildx
 2. Install **Microsoft** visual studio code, and in it the [devcontainer](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension.
-3. Open the repo in vscode and re-open in as a devcontainer, you can do that as you will be prompted or go to view -> command pallete -> and type reopen as devcontainer. This step will install all needed dependencies.
+3. Open the repo (Directly this folder, not a parent folder) in vscode and re-open in as a devcontainer, you can do that as you will be prompted or go to view -> command pallete -> and type reopen as devcontainer. This step will install all needed dependencies.
 - Make sure you are actually in the devcontainer, you should see this:
 
 ![image](https://github.com/user-attachments/assets/5f1dbfad-15d3-4e15-9824-05489205ca86)
