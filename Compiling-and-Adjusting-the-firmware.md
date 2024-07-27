@@ -13,8 +13,12 @@
    - And docker buildx
 2. Install **Microsoft** visual studio code, and in it the [devcontainer](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension.
 3. Open the repo in vscode and re-open in as a devcontainer, you can do that as you will be prompted or go to view -> command pallete -> and type reopen as devcontainer. This step will install all needed dependencies.
-   - If nothing appears on the taskbar bellow (There should be colorful buttons from me and some icons from platformio), make sure vscode extensions are installed, the list is [here](https://github.com/Szybet/InkWatchy/blob/master/.devcontainer/default/devcontainer.json#L5). It can take a while to install them, or you need to trigger it yourself
-   - Don't do anything until the platformio notification on the right bottom side disappears.
+- Make sure you are actually in the devcontainer, you should see this:
+
+![image](https://github.com/user-attachments/assets/5f1dbfad-15d3-4e15-9824-05489205ca86)
+
+- If nothing appears on the taskbar bellow (There should be colorful buttons from me and some icons from platformio), make sure vscode extensions are installed, the list is [here](https://github.com/Szybet/InkWatchy/blob/master/.devcontainer/default/devcontainer.json#L5). It can take a while to install them, or you need to trigger it yourself
+- Don't do anything until the platformio notification on the right bottom side disappears.
 4. Select your platformio environment for your device, like that:
 
 ![image](https://github.com/Szybet/InkWatchy/assets/53944559/1bdb9dae-6f0d-4f51-bb21-b1676033bb37)
