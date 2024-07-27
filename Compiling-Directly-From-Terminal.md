@@ -1,3 +1,5 @@
+This method is less supported and managed by [Saiyaken-PHOENIX](https://github.com/Saiyaken-PHOENIX)
+
 # InkWatchy Compilation through Terminal  
   
   **This is by no means a definitive instruction set. This is built with Arch users in mind that has an extreme and unhealthy disdain for modern IDEs (Looking at YOU, Arduino IDE with Electrun and BS Code), think IDEs are bloat (Looking at YOU again Arduion IDE with Electrun and every other Electron-built thing in existence... Thanks, Google) and would rather reject modernity and return to Terminal.**
@@ -107,8 +109,5 @@ Inside the Docker shell instance, run
 >`pio run -t upload -e Watchy_2` (for Watchy v2 owners)
 
 >`pio run -t uploud -e Watchy_3` (for Watchy v3 owners)
-
-
-Even though there should be failsafes to keep the device from turning into an absolute brick, there's some good practices you should adhere to.  Such as this one -- ***DO NOT REMOVE YOUR DEVICE FROM USB OR MESS WITH IT WHILE FLASHING FIRMWARE!***
 
 After your device has received the firmware, reset it by holding both top two buttons again (Back and Up) for 5 seconds, this time releasing the Up button (the one on the right) before releasing the Back button.  Your device should show a new screen from your InkWatchy firmware you just flashed.  Enjoy, and you're welcome.
