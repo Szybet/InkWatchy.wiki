@@ -3,10 +3,8 @@ Look at the video, you will figure out the rest. You can configure watchface mod
 
 [Kooha-2024-04-29-22-38-18.webm](https://github.com/Szybet/InkWatchy/assets/53944559/ef565b8c-5368-4eef-bdff-98cb2a7d4ace)
 
-### Time setup
-Go to `src/defines/config.h` and look for `TIME_OFFSET_S` and set it to your value. It's just offset from UTC0 time in seconds. 
-
-After that, flash your device. To sync the time with the internet (NTP) look at the next step
+### Time, timezone setup
+At default, InkWatchy will try to ques the timezone when syncing with wifi. It may not be accurate, so you may need to set it manually. Go to `config.h` to the timezone section to edit it, then reflash. Read it carefully, because you may need to set the POSIX format instead of OLSON.
 
 ### Wifi setup & Turning on wifi
 Go to `src/defines/confidential.h` and in `WIFI_SSIDX` and `WIFI_PASSX` put your wifi name and password. You can use many wifi network, up to 10 
