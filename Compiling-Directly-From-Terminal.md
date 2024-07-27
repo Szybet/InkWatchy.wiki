@@ -1,6 +1,10 @@
 This method is less supported and managed by [Saiyaken-PHOENIX](https://github.com/Saiyaken-PHOENIX)
 
+
+***
+
 # InkWatchy Compilation through Terminal  
+  `:Updated as of InkWatchy v0.4` 
   
   **This is by no means a definitive instruction set. This is built with Arch users in mind that has an extreme and unhealthy disdain for modern IDEs (Looking at YOU, Arduino IDE with Electrun and BS Code), think IDEs are bloat (Looking at YOU again Arduion IDE with Electrun and every other Electron-built thing in existence... Thanks, Google) and would rather reject modernity and return to Terminal.**
   
@@ -21,13 +25,13 @@ This method is less supported and managed by [Saiyaken-PHOENIX](https://github.c
   
  > `~ git clone https://github.com/Szybet/InkWatchy.git`
   
-  The root of the repository will be referred to from here on out as '[$InkWatchy]' from here on out.  Please make sure you don't type in the brackets ("[]") along with your command, unless directly instructed to do so.
+  The root of the repository will be referred to from here on out as '[~$InkWatchy]' from here on out.  Please make sure you don't type in the brackets ("[]") along with your command, unless directly instructed to do so.
   
   ___
   ## Setting up Docker
   From terminal, enter
   
->  `~ docker buildx build /[$InkWatchy]/resources/tools/other/compile/  --tag [ImageTag/ImageID]`
+>  `~ docker buildx build /[~$InkWatchy]/resources/tools/other/compile/  --tag [ImageTag/ImageID]`
   
 Tagging isn't completely necessary but will make things a lot easier to find.  The Tag name will be referred to as `[ImageTag/ImageID]` henceforth.
   
@@ -69,8 +73,6 @@ Change your current directory with this command:
 
 This is where the fun of compiling the actual firmware begins...  
   
-  **NOTE: Watchy V3 owners may have to do this step,** `echo Watchy_3 > /tmp/inkwatchy_env` , **to get a properly compiled firmware for your device.  A fix may be implemented for this soon**
-  
   ____
   ## Compiling and Setup of InkWatchy Firmware
   
@@ -94,12 +96,6 @@ This is where the fun of compiling the actual firmware begins...
 
 **NOTE: When firmware has finished compiling, you can (and should) change some of the settings in** `[$InkWatchy]/src/defines/config.h` **and** `[$InkWatchy]/src/defines/confidential.h` **to suit your needs with Wifi, timezones, sleep timeout, etc.**
 
-If recompiling is needed (after adjusting settings mentioned above), do this at 
-
->`pio run -e Watchy_2` (For Watchy v2 owners)
-
->`pio run -e Watchy_3` (for Watchy v3 owners)
-
 ___
 ## Sending Firmware to Your Watchy Device
 
@@ -109,5 +105,8 @@ Inside the Docker shell instance, run
 >`pio run -t upload -e Watchy_2` (for Watchy v2 owners)
 
 >`pio run -t uploud -e Watchy_3` (for Watchy v3 owners)
+
+
+Even though there should be failsafes to keep the device from turning into an absolute brick, there's some good practices you should adhere to.  Such as this one -- ***DO NOT REMOVE YOUR DEVICE FROM USB OR MESS WITH IT WHILE FLASHING FIRMWARE!***
 
 After your device has received the firmware, reset it by holding both top two buttons again (Back and Up) for 5 seconds, this time releasing the Up button (the one on the right) before releasing the Back button.  Your device should show a new screen from your InkWatchy firmware you just flashed.  Enjoy, and you're welcome.
