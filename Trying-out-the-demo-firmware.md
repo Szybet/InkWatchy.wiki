@@ -16,6 +16,7 @@
 3. Flash
    - Easiest way, using webserial
       - You need a chromium based browser: Google chrome, chromium, brave etc.
+      - Select the device, on linux those will be `ttyACM` or `ttyUSB` never `ttyS`. On linux you also need to be in the proper user group, `uucp` or `dialout` for this to work
       - Depending on what website you use, remember one thing: the offset is `0x00000`, there is only one file to upload
       - After flashing, you may need to refresh the page, reconnect (maybe in log mode this time) and reset the device yourself
       - Here are the links, I had more success with adafruit website, but sometimes nothing worked. If so, go to the esptool method.
@@ -34,4 +35,5 @@ esptool.py write_flash 0x00000 demo-program.bin
 Now you should have a working demo. Further notes:
 - You need to create a hotspot with SSID `hotspot` and password `12345678` to sync the time in the demo. It can't be changed because [It requires recompilation for now](https://github.com/Szybet/InkWatchy/wiki/Basic-functionality#wifi-setup). 
 - The password for the vault is `1`
-- The first boot may be a bit slower
+- The first boot may be a bit slower, max 10 seconds I think
+- Weather after syncing is for Hamburg in Germany, to set it to your location, you need to recompile
