@@ -1,4 +1,8 @@
-### Debugging docker, resources generation, platformio
+### Debugging docker
+- Have you installed docker desktop at some point? If `docker context ls` shows 2 entries, something is wrong, executing `docker context use default` may fix it.
+- Credentials / login problem fix: https://stackoverflow.com/questions/65896681/exec-docker-credential-desktop-exe-executable-file-not-found-in-path
+
+### Debugging resources generation, platformio
 - Set your dns to 1.1.1.1
 
 ### General troubleshooting / catching bugs / helping me improve the firmware guide
