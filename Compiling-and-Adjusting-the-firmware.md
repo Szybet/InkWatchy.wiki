@@ -1,7 +1,7 @@
 ## Just before you start...
 - In [Q&A](https://github.com/Szybet/InkWatchy/wiki/Q&A) I explained why this process is so complicated. If you want you can just use the demo binary.
 - As noted in the readme, if all of this is too much for you I can manage your personal firmware for a small coffe
-- the Q&A contains some answers regarding other compilation methods (no vscode, no docker), and other answers
+- the Q&A contains some answers to some questions, and the troubleshooting guide contains solving common problems, look it up too
 
 ## Note for windows users:
 - [Stop using windows, microsoft will spy on you even more because of the AI thing. Go linux. Love the penguin.](https://news.itsfoss.com/microsoft-windows-creepy-ai-move/)
