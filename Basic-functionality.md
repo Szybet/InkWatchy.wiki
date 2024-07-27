@@ -8,7 +8,7 @@ Go to `src/defines/config.h` and look for `TIME_OFFSET_S` and set it to your val
 
 After that, flash your device. To sync the time with the internet (NTP) look at the next step
 
-### Wifi setup
+### Wifi setup & Turning on wifi
 Go to `src/defines/confidential.h` and in `WIFI_SSIDX` and `WIFI_PASSX` put your wifi name and password. You can use many wifi network, up to 10 
 
 After that, input other confidential values as open weather key, coin lib key etc. After that, flash your device
