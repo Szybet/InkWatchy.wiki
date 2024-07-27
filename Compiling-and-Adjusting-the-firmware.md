@@ -15,18 +15,22 @@
    - And docker buildx
 2. Install **Microsoft** visual studio code, and in it the [devcontainer](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension.
 3. Get the repo, you can follow this tutorial here: https://www.youtube.com/watch?v=ILJ4dfOL7zs
-4. Open the repo (Directly this folder, not a parent folder) in vscode and re-open in as a devcontainer, you can do that as you will be prompted or go to view -> command pallete -> and type reopen as devcontainer. This step will install all needed dependencies.
+4. Open the repo (Directly this folder, not a parent folder) in vscode and re-open in as a devcontainer, you can do that as you will be prompted or go to view -> command pallete -> and type reopen as devcontainer. Then select the "default" devcontainer configuration. This step will install all needed dependencies.
 - Make sure you are actually in the devcontainer, you should see this:
 
 ![image](https://github.com/user-attachments/assets/5f1dbfad-15d3-4e15-9824-05489205ca86)
 
-- If nothing appears on the taskbar bellow (There should be colorful buttons from me and some icons from platformio), make sure vscode extensions are installed, the list is [here](https://github.com/Szybet/InkWatchy/blob/master/.devcontainer/default/devcontainer.json#L5). It can take a while to install them, or you need to trigger it yourself
+- If nothing appears on the taskbar bellow (There should be colorful buttons from me and some icons from platformio), make sure vscode extensions are installed, the list is [here](https://github.com/Szybet/InkWatchy/blob/master/.devcontainer/default/devcontainer.json#L5). It can take a while to install them, or you need to trigger it yourself. A little tutorial on that [here](https://code.visualstudio.com/docs/editor/extension-marketplace)
 - Don't do anything until the platformio notification on the right bottom side disappears.
 5. Select your platformio environment for your device, like that:
 
 ![image](https://github.com/Szybet/InkWatchy/assets/53944559/1bdb9dae-6f0d-4f51-bb21-b1676033bb37)
 
-6. Click the purple "Compile" button (not the one from platformio) that appeared on the taskbar on the bottom. Then the "First build" button. It will setup everything and built it, after that you can use the provided platformio buttons / functions.
+6. Click the purple "Compile" button (not the one from platformio) that appeared on the taskbar on the bottom. 
+
+![image](https://github.com/user-attachments/assets/0e5e82ed-e123-439e-b7d2-a6dea1718e07)
+
+Then the "First build" button. It will setup everything and built it, after that you can use the provided platformio buttons / functions.
    - Don't worry about errors, warnings. There is a pre step that uses ninja to prepare esp idf things, it will fail by design but it will provide further files for the build. The compile command runs 2 times for that reason. TLDR: don't worry until it stops and there is an error at the end. If you are a wizard and want to help me fix this behavior, you know what to do.
    - Don't worry about platformio not being able to configure or something, platformio is stupid
 7. Now you can use platformio buttons
