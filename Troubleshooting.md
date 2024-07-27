@@ -1,3 +1,6 @@
+### Debugging docker, resources generation, platformio
+- Set your dns to 1.1.1.1
+
 ### General troubleshooting / catching bugs / helping me improve the firmware guide
 - If you moved from one firmware to mine, consider erasing the flash fully first
 - If your firmware crashed, try retrieving the coredump. I have a tool for that in `resources/tools/other/tasks/taskerEsp.sh`
