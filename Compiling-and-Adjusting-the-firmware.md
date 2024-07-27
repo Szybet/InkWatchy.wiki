@@ -20,10 +20,16 @@
 5. Click the purple "Compile" button (not the one from platformio) that appeared on the taskbar on the bottom. Then the "First build" button. It will setup everything and built it, after that you can use the provided platformio buttons / functions.
    - Don't worry about errors, warnings. There is a pre step that uses ninja to prepare esp idf things, it will fail by design but it will provide further files for the build. The compile command runs 2 times for that reason. TLDR: don't worry until it stops and there is an error at the end. If you are a wizard and want to help me fix this behavior, you know what to do.
    - Don't worry about platformio not being able to configure or something, platformio is stupid
-6. Now you can use platformio buttons, like flash and monitor. Check out my custom buttons for other things you may need (like flashing the littlefs filesystem with your resources, updating resources themself)
+6. Now you can use platformio buttons
 
 ![image](https://github.com/Szybet/InkWatchy/assets/53944559/e63fcdd1-19a2-455e-b69f-192e8b8661f1)
 
 (Hover over those buttons to get a hint about what they do)
+
+7. Now your watchy screen should change, but it's ugly. To upload resources, click this button:
+
+![image](https://github.com/user-attachments/assets/37c8a386-81d5-416f-9e3e-dda552d463cb)
+
+Then "Flash filesystem" button
 
 Now continue to other wiki pages for further guidance or contact me directly for questions
