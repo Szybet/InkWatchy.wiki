@@ -1,18 +1,13 @@
-### As I don't have a watchy v3 I'm unable to create demo images (and test them) so creating them is pointless, you need to compile for the v3 yourself
-
-This is for the watchy v2
-
 1. Grab a firmware
-   - Recent, **experimental one** from actions:
+   - From official releases, probably less experimental ;)
+       - https://github.com/Szybet/InkWatchy/releases
+   - Recent (Still compare dates), ***experimental one*** from actions. This is not supported that much, there may be no files to download there:
      <details> 
      <summary>Explanation video</summary>
 
      [Kooha-2024-06-02-22-57-46.webm](https://github.com/Szybet/InkWatchy/assets/53944559/1bcfaf32-1e1e-4363-90f8-59bf4f6081fd)
 
      </details>
-
-   - From official releases, probably less experimental ;)
-       - https://github.com/Szybet/InkWatchy/releases
 2. Notes
    - You need a 4Mb binary file. If it's zipped in any way, unzip it
    - Watchy sometimes (most often...) doesn't work with USB 3.0. You need a true 2.0 (or less, 1.1, 1.0) port or hub.
