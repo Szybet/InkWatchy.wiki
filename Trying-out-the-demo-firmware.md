@@ -1,4 +1,4 @@
-1. Grab a firmware
+1. Grab a demo firmware (For your device)
    - From official releases, probably less experimental ;)
        - https://github.com/Szybet/InkWatchy/releases
    - Recent (Still compare dates), ***experimental one*** from actions. This is not supported that much, there may be no files to download there:
