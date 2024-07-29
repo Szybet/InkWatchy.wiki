@@ -9,5 +9,5 @@
   * ### [Updating the firmware](./Updating-the-firmware)
   * ### [For developers](./For-developers)
 ## Device specific
-  * ### Watchy-v3
+  * ### Watchy v3
     * [**How to reset the Watchy v3**](./Watchyv3‐reset)
