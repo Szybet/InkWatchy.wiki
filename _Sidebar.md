@@ -10,4 +10,4 @@
   * ### [For developers](./For-developers)
 ## Device specific
   * ### Watchy v3
-    * [**How to reset the Watchy v3**](./Watchyv3‐reset)
+    * [**How to reset the Watchy v3**](./Watchy%C2%A0v3-reset)
