@@ -19,7 +19,7 @@
       - Select the device, on linux those will be `ttyACM` or `ttyUSB` never `ttyS`.
       - Depending on what website you use, remember one thing: the offset is `0x00000`, there is only one file to upload
       - After flashing, you may need to refresh the page, reconnect (maybe in log mode this time) and reset the device yourself
-      - Here are the links, I had more success with adafruit website, but sometimes nothing worked. If so, go to the esptool method.
+      - Here are the links, Try both of them, maybe one will work, but sometimes nothing worked. If so, go to the esptool method.
           - https://adafruit.github.io/Adafruit_WebSerial_ESPTool/
           - https://github.com/espressif/esptool-js
    - Esptool
