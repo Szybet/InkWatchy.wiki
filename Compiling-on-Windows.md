@@ -2,7 +2,7 @@
 Make sure you have WSL2 installed and running \
 https://learn.microsoft.com/en-us/windows/wsl/install \
 Latest usbipd-win \
-https://github.com/dorssel/usbipd-win/releases  \
+https://github.com/dorssel/usbipd-win/releases  
 
 VS extensions: \
 Remote Development with the extention pack \
