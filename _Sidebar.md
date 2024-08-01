@@ -5,7 +5,7 @@
   * ### [Compiling and Adjusting the firmware](./Compiling-and-Adjusting-the-firmware)
 ## Advanced
   * ### [Compiling Directly From Linux Terminal](./Compiling-Directly-From-Terminal)
-  * ### [Compiling on Windows](./Compiling-From-Windows)
+  * ### [Compiling on Windows](./Compiling-on-Windows)
   * ### [Troubleshooting](./Troubleshooting)
   * ### [Updating the firmware](./Updating-the-firmware)
   * ### [For developers](./For-developers)
