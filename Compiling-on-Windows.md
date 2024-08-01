@@ -18,10 +18,12 @@ apt install python3-venv -y
 ## Passthrough Usb Connection
 https://learn.microsoft.com/en-us/windows/wsl/connect-usb 
 1. Run powershell as administrator
-2. Execute (powershell) and try to identify your watchy BUSID. For example mine was 2-2 (remember to change it)
+2. Execute (powershell)
 ```
 usbipdg list
-
+```
+3. Try to identify your watchy BUSID. For example mine was 2-2 (remember to change it) and execute:
+```
 usbipd bind --busid 2-2
 usbipd attach --wsl --busid 2-2 
 ```
