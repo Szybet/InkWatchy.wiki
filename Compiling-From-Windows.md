@@ -1,0 +1,79 @@
+## Prerequisites
+Make sure you have WSL2 installed and running \
+https://learn.microsoft.com/en-us/windows/wsl/install \
+Latest usbipd-win \
+https://github.com/dorssel/usbipd-win/releases  \
+
+VS extensions: \
+Remote Development with the extention pack \
+https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack
+
+## Install Python interpreter for PlatformIO
+Open terminal and execute:
+(powershell)
+```
+wsl -u root
+apt install python3-venv -y
+```
+## Passthrough Usb Connection
+https://learn.microsoft.com/en-us/windows/wsl/connect-usb 
+1. Run powershell as administrator
+2. Execute (powershell) and try to identify your watchy BUSID. For example mine was 2-2 (remember to change it)
+```
+usbipdg list
+```
+3. Execute (powershell)
+```
+usbipd bind --busid 2-2
+usbipd attach --wsl --busid 2-2 
+```
+### How to check if its working
+Execute (powershell)
+```
+wsl -u root
+lsusb
+```
+
+## Connect to WSL
+1. From VS select Remote host -> Connect to WSL `OR` view -> command pallete -> and type Connect to WSL \
+![image](https://github.com/user-attachments/assets/4e0dc3e3-6516-4437-a12a-20e930c88581)
+
+2. You should now see (down left) `WSL: Ubuntu` \
+![image](https://github.com/user-attachments/assets/aaa8f2d5-3cbc-4da9-8169-0302b9ac2be0) 
+
+## Clone and compile 
+1. Clone the Repository, you can follow this tutorial here: https://www.youtube.com/watch?v=ILJ4dfOL7zs \
+![image](https://github.com/user-attachments/assets/f90634d6-36c6-4142-a95a-2948bd9ce139) \
+![image](https://github.com/user-attachments/assets/c6325355-ef4a-44a2-bbc7-07135e9d2e26) \
+![image](https://github.com/user-attachments/assets/c710eefb-08b8-47b6-8e52-e6ed55f4a26e)
+
+2. Open the repo \
+![image](https://github.com/user-attachments/assets/d7f3e0db-4111-431a-8149-4050d63a3814)
+
+3. Reopen in Container (right down) \
+![image](https://github.com/user-attachments/assets/fafee34c-6765-490b-aca5-91e57741bea3)
+
+4. Choose `default` (middle up) \
+![image](https://github.com/user-attachments/assets/76ac3e7f-a5e1-452e-927a-5a6412de8ebe)
+
+5. Make sure the required extensions are installed/installing \
+![image](https://github.com/user-attachments/assets/46a34afa-d523-4b71-ad7d-6497f14afa97)
+
+6. Wait for everything to install and press `Reload Now` (right down) \
+![image](https://github.com/user-attachments/assets/ecfa9248-36fd-4b9f-afdf-2688e1025e16)
+
+7. Press `Compile` (bottom left) and select `2 First build` \
+![image](https://github.com/user-attachments/assets/9f22d27c-e0dc-4ea1-bc8f-de861d7523fe) \
+![image](https://github.com/user-attachments/assets/f1308b45-3432-4a9a-9b0e-28f742775d36)
+
+8. After everything is finished (don`t worry, it might take some time), you can now use PlatformIO interface and buttons
+
+9. Upload \
+![image](https://github.com/user-attachments/assets/724d3bc8-f916-4d71-b577-8a6c246cfee4) \
+If your device is not found go back to Passthrough Usb Connection
+
+10. Press Resources / Filesystem (bottom left) and select `1 Generate Resources`. After its done go back and select `2 Flash Resources` \
+![image](https://github.com/user-attachments/assets/0b00a5f8-d585-47f5-90fa-9d3f3e207427) \
+![image](https://github.com/user-attachments/assets/4bf45bd8-4f09-4cfd-beb6-da900db4b8f2)
+
+11. Thats it, enjoy your inkwatchy and continue reading the wiki.
