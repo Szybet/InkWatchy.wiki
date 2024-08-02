@@ -6,8 +6,9 @@
 ## Note for windows users:
 - Follow this [Tutorial](https://github.com/Szybet/InkWatchy/wiki/Compiling-on-Windows) for Compiling on Windows
 - [Stop using windows, microsoft will spy on you even more because of the AI thing. Go linux. Love the penguin.](https://news.itsfoss.com/microsoft-windows-creepy-ai-move/)
+- If you try compiling on windows inside docker and you uncounter problems like "file not found" execute this in the terminal inside of the container: `find . -type f -exec dos2unix {} \;` (maybe you will need to install this command via `sudo apt-get install dos2unix`
+### If you don't want to use wsl:
 - You can compile it in the devcontainer but you can't flash it, you could figure out an external script with esptool to flash everything what's needed, but this work needs to be done and I don't have windows
-- If you try compiling on windows inside docker and you uncounter problems like "file not found" execute this in the terminal inside of the container: `find . -type f -exec dos2unix {} \;`
 - If it's slow: https://forums.docker.com/t/configure-the-number-of-cpus-and-memory-used-by-docker-desktop-on-windows/138329/9
 
 # Compiling
