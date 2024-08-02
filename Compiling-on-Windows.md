@@ -1,3 +1,5 @@
+Guide made by jbr929
+
 ## Prerequisites
 Make sure you have WSL2 installed and running \
 https://learn.microsoft.com/en-us/windows/wsl/install \
