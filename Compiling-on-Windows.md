@@ -74,7 +74,7 @@ lsusb
 ![image](https://github.com/user-attachments/assets/724d3bc8-f916-4d71-b577-8a6c246cfee4) \
 If your device is not found go back to Passthrough Usb Connection
 
-10. Press Resources / Filesystem (bottom left) and select `1 Generate Resources`. After its done go back and select `2 Flash Resources` \
+10. Press Resources / Filesystem (bottom left) and select `1 Generate Resources`. After its done go back and select `2 Flash Filesystem` \
 ![image](https://github.com/user-attachments/assets/0b00a5f8-d585-47f5-90fa-9d3f3e207427) \
 ![image](https://github.com/user-attachments/assets/4bf45bd8-4f09-4cfd-beb6-da900db4b8f2)
 
