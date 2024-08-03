@@ -56,8 +56,8 @@ lsusb
 1. Clone the Repository, you can follow this tutorial here: https://www.youtube.com/watch?v=ILJ4dfOL7zs \
 ![image](https://github.com/user-attachments/assets/f90634d6-36c6-4142-a95a-2948bd9ce139) \
 ![image](https://github.com/user-attachments/assets/c6325355-ef4a-44a2-bbc7-07135e9d2e26) \
-![image](https://github.com/user-attachments/assets/c710eefb-08b8-47b6-8e52-e6ed55f4a26e)
-
+![image](https://github.com/user-attachments/assets/c710eefb-08b8-47b6-8e52-e6ed55f4a26e) \
+Press ok
 2. Open the repo \
 ![image](https://github.com/user-attachments/assets/d7f3e0db-4111-431a-8149-4050d63a3814)
 
