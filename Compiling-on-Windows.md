@@ -19,7 +19,7 @@ apt install python3-venv -y
 ```
 ## Passthrough Usb Connection
 https://learn.microsoft.com/en-us/windows/wsl/connect-usb 
-1. Run powershell as administrator
+1. **Close and reopen powershell as administrator**
 2. Execute (powershell)
 ```
 usbipd list
