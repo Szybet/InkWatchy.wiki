@@ -25,6 +25,7 @@ https://learn.microsoft.com/en-us/windows/wsl/connect-usb
 usbipd list
 ```
 3. Try to identify your watchy BUSID. For example mine was 2-2 (remember to change it) and execute:
+![image](https://github.com/user-attachments/assets/7c733676-5b92-46a5-a7f1-0fa4e9a7f5a7)
 ```
 usbipd bind --busid 2-2
 usbipd attach --wsl --busid 2-2 
