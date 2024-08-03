@@ -6,7 +6,7 @@ https://learn.microsoft.com/en-us/windows/wsl/install \
 Latest usbipd-win \
 https://github.com/dorssel/usbipd-win/releases  
 
-VS extensions: \
+VS Code extensions: \
 Remote Development with the extention pack \
 https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack
 
@@ -25,11 +25,16 @@ https://learn.microsoft.com/en-us/windows/wsl/connect-usb
 usbipd list
 ```
 3. Try to identify your watchy BUSID. For example mine was 2-2 (remember to change it) and execute:
+
 ![image](https://github.com/user-attachments/assets/7c733676-5b92-46a5-a7f1-0fa4e9a7f5a7)
 ```
 usbipd bind --busid 2-2
 usbipd attach --wsl --busid 2-2 
 ```
+**If you get** `usbipd: error: There is no WSL2 2 distribution"](usbipd: error: There is no WSL2 2 distribution running;` **or similar, open ubuntu and try again**
+
+![image](https://github.com/user-attachments/assets/827afa31-3e24-4fb7-886c-87ab88544698)
+
 ### How to check if its working
 Execute (powershell)
 ```
@@ -38,10 +43,13 @@ lsusb
 ```
 
 ## Connect to WSL
-1. From VS select Remote host -> Connect to WSL `OR` view -> command pallete -> and type Connect to WSL \
+1. From VS Code select Remote host (blue icon, bottom left) -> Connect to WSL `OR` view -> command pallete -> and type Connect to WSL \
+
+![image](https://github.com/user-attachments/assets/796783cd-0bea-4fb0-af1b-8c1ab7dcd625)
+
 ![image](https://github.com/user-attachments/assets/4e0dc3e3-6516-4437-a12a-20e930c88581)
 
-2. You should now see (down left) `WSL: Ubuntu` \
+2. You should now see `WSL: Ubuntu` \
 ![image](https://github.com/user-attachments/assets/aaa8f2d5-3cbc-4da9-8169-0302b9ac2be0) 
 
 ## Clone and compile 
@@ -53,7 +61,7 @@ lsusb
 2. Open the repo \
 ![image](https://github.com/user-attachments/assets/d7f3e0db-4111-431a-8149-4050d63a3814)
 
-3. Reopen in Container (right down) \
+3. Reopen in Container (bottom right) \
 ![image](https://github.com/user-attachments/assets/fafee34c-6765-490b-aca5-91e57741bea3)
 
 4. Choose `default` (middle up) \
@@ -62,7 +70,7 @@ lsusb
 5. Make sure the required extensions are installed/installing \
 ![image](https://github.com/user-attachments/assets/46a34afa-d523-4b71-ad7d-6497f14afa97)
 
-6. Wait for everything to install and press `Reload Now` (right down) \
+6. Wait for everything to install and press `Reload Now` (bottom right) \
 ![image](https://github.com/user-attachments/assets/ecfa9248-36fd-4b9f-afdf-2688e1025e16)
 
 7. Press `Compile` (bottom left) and select `2 First build` \
