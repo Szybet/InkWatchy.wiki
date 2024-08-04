@@ -47,4 +47,7 @@ Then the "First build" button. It will setup everything and built it, after that
 
 Then "Flash filesystem" button
 
+# Further adjusting
+To change / update / enable / disable some features you may need to re upload both the filesystem and the firmware. For example books, vault, images, fonts, watchface module images need re uploading the filesystem and the firmware too. Think of it like that, the firmware contains the logic and the filesystem contains the resources (as in data) for that logic to use.
+
 Now continue to other wiki pages for further guidance or contact me directly for questions
