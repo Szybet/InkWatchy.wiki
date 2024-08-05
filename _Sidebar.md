@@ -2,7 +2,7 @@
   * ### [Trying out the demo firmware](./Trying-out-the-demo-firmware)
   * ### [Basic functionality](./Basic-functionality)
   * ### [Q&A](./Q&A)
-  * ### [Compiling and Adjusting the firmware](./Compiling-and-Adjusting-the-firmware)
+  * ### [Official guide to compile and adjust](./Compiling-and-Adjusting-the-firmware)
 ## Advanced (hard)
   * ### [Compiling Directly From Linux Terminal](./Compiling-Directly-From-Terminal)
   * ### [Compiling on Windows](./Compiling-on-Windows)
