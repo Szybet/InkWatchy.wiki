@@ -3,7 +3,7 @@
   * ### [Basic functionality](./Basic-functionality)
   * ### [Q&A](./Q&A)
   * ### [Compiling and Adjusting the firmware](./Compiling-and-Adjusting-the-firmware)
-## Advanced
+## Advanced (hard)
   * ### [Compiling Directly From Linux Terminal](./Compiling-Directly-From-Terminal)
   * ### [Compiling on Windows](./Compiling-on-Windows)
   * ### [Troubleshooting](./Troubleshooting)
