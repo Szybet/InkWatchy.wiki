@@ -1,3 +1,7 @@
+### Windows.
+- If you try compiling on windows and you uncounter problems like "file not found" execute this in the terminal inside of the container: `find . -type f -exec dos2unix {} \;` (maybe you will need to install this command via `sudo apt-get install dos2unix`)
+- Similar, if you encounter the problem "permissions not found" or smth like that, try this: `find . -type f -name "*.sh" -exec chmod +x {} \;`
+
 ### Debugging docker
 - Have you installed docker desktop at some point? If `docker context ls` shows 2 entries, something is wrong, executing `docker context use default` may fix it.
 - Credentials / login problem fix: https://stackoverflow.com/questions/65896681/exec-docker-credential-desktop-exe-executable-file-not-found-in-path
