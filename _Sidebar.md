@@ -3,12 +3,19 @@
   * ### [Basic functionality](./Basic-functionality)
   * ### [Q&A](./Q&A)
   * ### [Official guide to compile and adjust](./Compiling-and-Adjusting-the-firmware)
-## Advanced (hard)
-  * ### [Compiling Directly From Linux Terminal](./Compiling-Directly-From-Terminal)
-  * ### [Compiling on Windows](./Compiling-on-Windows)
+## Less basic things
   * ### [Troubleshooting](./Troubleshooting)
   * ### [Updating the firmware](./Updating-the-firmware)
+
+<details>
+  <summary><h2>Advanced (hard)</h2><br>use only if you know what you are doing</summary>
+  
+  * ### [Compiling Directly From Linux Terminal](./Compiling-Directly-From-Terminal)
+  * ### [Compiling on Windows](./Compiling-on-Windows)
   * ### [For developers](./For-developers)
+
+</details>
+
 ## Device specific
   * ### Watchy v3
     * [**How to reset the Watchy v3**](./Watchy%C2%A0v3-reset)
