@@ -4,9 +4,11 @@
 - the Q&A contains some answers to some questions, and the troubleshooting guide contains solving common problems, look it up too
 
 ## Note for windows users:
-- Follow this [Tutorial](https://github.com/Szybet/InkWatchy/wiki/Compiling-on-Windows) for Compiling on Windows
 - [Stop using windows, microsoft will spy on you even more because of the AI thing. Go linux. Love the penguin.](https://news.itsfoss.com/microsoft-windows-creepy-ai-move/)
-- If you try compiling on windows inside docker and you uncounter problems like "file not found" execute this in the terminal inside of the container: `find . -type f -exec dos2unix {} \;` (maybe you will need to install this command via `sudo apt-get install dos2unix`
+- There are 2 paths you can take:
+   - Follow this [Tutorial](https://github.com/Szybet/InkWatchy/wiki/Compiling-on-Windows) for Compiling on Windows using WSL, it's the best way you can go with, probably
+   - Use this tutorial here, which may be easier but at the end you will need to write 2 windows scripts to flash the firmware. I'm still looking for a windows guy who is able to do that...
+
 ### If you don't want to use wsl:
 - You can compile it in the devcontainer but you can't flash it, you could figure out an external script with esptool to flash everything what's needed, but this work needs to be done and I don't have windows
 - If it's slow: https://forums.docker.com/t/configure-the-number-of-cpus-and-memory-used-by-docker-desktop-on-windows/138329/9
