@@ -20,6 +20,10 @@ To enable books or vault, go to `config.h` and enable BOOKS to 1 or VAULT to 1. 
 
 Then put your books and images inside `resources/personal/books/` or `resources/personal/vault/` respectively. For books use pdf or epub, for vault use png 
 
+after that, put it into the device, just like the picture below
+
+![image](https://github.com/user-attachments/assets/db18a3b9-036d-4106-9c6d-d4f02d36e47f)
+
 ### Enabling weather
 You need to edit `confidential.h` longitude and latitude of your location, then reflash. You also need `WEATHER_INFO` in `config.h` enabled, but that's by default
 
