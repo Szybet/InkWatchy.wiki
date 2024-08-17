@@ -6,6 +6,8 @@
 ## Less basic things
   * ### [Troubleshooting](./Troubleshooting)
   * ### [Updating the firmware](./Updating-the-firmware)
+  * ### [Battery life](./InkWatchy-battery-life-measurements)
+
 
 <details>
   <summary><h2>Advanced (hard)</h2><br>use only if you know what you are doing</summary>
