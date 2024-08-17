@@ -40,7 +40,7 @@ So, with my *in depth research* of the average battery life (Of the **Watchy v2*
 
 ![image](https://github.com/user-attachments/assets/6fdda04e-b253-4b00-a743-02efb07f8930)
 
-InkWatchy gives you 1,5 day more than the average, or the bigger point I want to make is it's not worse, it just depends on your configuration ;)
+InkWatchy gives you 1 day and a bit more than the average, or the bigger point I want to make is it's not worse, it just depends on your configuration ;)
 
 What about a big battery?
 
