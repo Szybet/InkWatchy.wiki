@@ -4,7 +4,7 @@ Some notes about the experiment I performed:
 
 Notes about the software:
 - I disabled watchface modules, because depending on which one you use the battery life will change dramatically. While book, bitcoin, images modules will not impact battery that much, conway will, a lot
-- InkWatchy at default enters "night mode" between 23 and 06 o'clock and wakeups in 45 minute intervals. I kept this functionality, but in the other hand I disable power saving mode which disables wakeups at all after 40% of battery is reached. So depending on your configuration with these variables, your results can be different too
+- InkWatchy at default enters "night mode" between 23 and 06 o'clock and wakes up in 45 minute intervals. I kept this functionality, but in the other hand I disable power saving mode which disables wakeups at all after 40% of battery is reached. So depending on your configuration with these variables, your results can be different too
 - The commit that the software for compiled against is: `f2f5ed0b0253bbbe70a730297365fd8ab6fdcb52`. All later comparisons and "My battery life is bad help me" situations should be compared with this commit
 - The watchy was not interacted with, so it's just a pure "update time" test, which is 90% of what the watchy is doing
 - So in conclusions, this is a perfect scenario, no user input or changes, to make the measurements as objective as possible
