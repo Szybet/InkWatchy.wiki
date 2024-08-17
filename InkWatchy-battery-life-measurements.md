@@ -40,7 +40,9 @@ So, with my *in depth research* of the average battery life (Of the **Watchy v2*
 
 ![image](https://github.com/user-attachments/assets/6fdda04e-b253-4b00-a743-02efb07f8930)
 
-InkWatchy gives you 1 day and a bit more than the average, or the bigger point I want to make is it's not worse, it just depends on your configuration ;)
+Those are what the sellers say, I wouldn't and I don't trust those claims
+
+InkWatchy gives you 1 day and a bit more than the average (Which almost perfectly fits in the night mode no wake ups option enabled), or the bigger point I want to make is it's not worse, it just depends on your configuration ;)
 
 What about a big battery?
 
