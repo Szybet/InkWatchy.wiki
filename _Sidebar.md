@@ -1,8 +1,8 @@
 ## Basic
   * ### [Trying out the demo firmware](./Trying-out-the-demo-firmware)
+  * ### [Official guide to compile and adjust](./Compiling-and-Adjusting-the-firmware)
   * ### [Basic functionality and personalizing](./Basic-functionality)
   * ### [Q&A](./Q&A)
-  * ### [Official guide to compile and adjust](./Compiling-and-Adjusting-the-firmware)
 ## Less basic things
   * ### [Troubleshooting](./Troubleshooting)
   * ### [Updating the firmware](./Updating-the-firmware)
