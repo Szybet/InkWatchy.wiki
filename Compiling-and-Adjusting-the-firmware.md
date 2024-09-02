@@ -13,6 +13,10 @@
 - You can compile it in the devcontainer but you can't flash it, you could figure out an external script with esptool to flash everything what's needed, but this work needs to be done and I don't have windows
 - If it's slow: https://forums.docker.com/t/configure-the-number-of-cpus-and-memory-used-by-docker-desktop-on-windows/138329/9
 
+## Pre-note about errors
+- **Don't worry about errors, warnings until they stop you from doing something.** VScode and platformio is just pity and checks too fast for things and gets confused
+- Don't worry about platformio not being able to configure or something, platformio is stupid
+
 # Compiling
 1. Make sure you have [docker](https://docs.docker.com/engine/install/) installed and running on your system
    - **Do not use docker desktop, ever.** Use the regular docker engine via the terminal
@@ -35,8 +39,7 @@
 ![image](https://github.com/user-attachments/assets/0e5e82ed-e123-439e-b7d2-a6dea1718e07)
 
 Then the "First build" button. It will setup everything and built it, after that you can use the provided platformio buttons / functions.
-   - Don't worry about errors, warnings. There is a pre step that uses ninja to prepare esp idf things, it will fail by design but it will provide further files for the build. The compile command runs 2 times for that reason. TLDR: don't worry until it stops and there is an error at the end. If you are a wizard and want to help me fix this behavior, you know what to do.
-   - Don't worry about platformio not being able to configure or something, platformio is stupid
+
 7. Now you can use platformio buttons
 
 ![image](https://github.com/Szybet/InkWatchy/assets/53944559/e63fcdd1-19a2-455e-b69f-192e8b8661f1)
