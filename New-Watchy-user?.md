@@ -11,7 +11,7 @@ Now you should learn about your watchy here: https://github.com/Szybet/WatchySou
 If you are a watchy v3 user, you should also be interested in the review in the link above too
 
 Now, some key points:
-- Use a modern firmware. I suggest InkWatchy (You are now on the wiki of it!) or Watchy GSR
+- Use a modern firmware. I suggest InkWatchy (You are now on the wiki of it!) or Watchy GSR. Others will not work, not even compile and barely anyone will help you, so no, use those 2 firmwares
 - Don't use Arduino IDE, ever. Only platformio
 - The SQFMI docs suck, don't trust them
 - Here is the *"Better"* Watchy community, feel free to ask questions there: https://discord.gg/6PUmRXZRGD ;)
