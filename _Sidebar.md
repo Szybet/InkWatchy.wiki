@@ -24,3 +24,6 @@
     * [**How to reset the Watchy v3**](./Watchy%C2%A0v3-reset)
   * ### Watchy v2
     * [**How to reset the Watchy v2**](./Watchy-v2-reset)
+
+## Other
+  * ### [New Watchy owner?](./New-Watchy-user)
