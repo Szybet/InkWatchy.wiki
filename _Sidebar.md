@@ -19,6 +19,7 @@
 </details>
 
 ## Device specific
+  * ### [Identify your device](./Identify-the-device)
   * ### Watchy v3
     * [**How to reset the Watchy v3**](./Watchy%C2%A0v3-reset)
   * ### Watchy v2
