@@ -1,3 +1,4 @@
+Please make sure that you have a watchy v3, this combination will not work for watchy v2
 # How to reset the device?
 1. Press and hold the **top** two buttons:
    - **Left:** Cancel/Back
