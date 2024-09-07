@@ -9,7 +9,6 @@
 
 ### Debugging resources generation, platformio
 - Set your dns to 1.1.1.1
-- If your resource generation doesn't work, you get errors about magick "file not found" go to `resources/tools/other/in` and execute `dd if=/dev/zero bs=1 count=3 seek=8 conv=notrunc of=magick`. Appimages are stupid.
 
 ### General troubleshooting / catching bugs / helping me improve the firmware guide
 - If you moved from one firmware to mine, consider erasing the flash fully first
