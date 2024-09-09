@@ -15,3 +15,5 @@ Now, some key points:
 - Don't use Arduino IDE, ever. Only platformio
 - The SQFMI docs suck, don't trust them
 - Here is the *"Better"* Watchy community, feel free to ask questions there: https://discord.gg/6PUmRXZRGD ;)
+
+Apart from this wiki, here are some more resources about the watchy: https://github.com/Szybet/WatchySourcingHub
