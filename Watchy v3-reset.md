@@ -5,8 +5,6 @@ Please make sure that you have a watchy v3, this combination will not work for w
    - **Right:** Up
    - Hold for 5 seconds (your operating system may make a notice sound that a USB device changed, or it may appear in logs, on linux in dmesg).
 
-2. Release the **left** button first to enter Bootloader Mode (firmware upload/serial debug).
-
-(Now upload your program, Then continue to the next step)
-
-3. Release the **right** button first to reset the Watchy.
+Now, while holding 2 buttons, you have 2 options:
+- Release the **left** button first to enter Bootloader Mode (firmware upload/serial debug). Then repeat the process to reset if the watchy doesn't reset itself
+- Release the **right** button first to reset the Watchy.
