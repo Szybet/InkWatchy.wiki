@@ -7,4 +7,6 @@ Please make sure that you have a watchy v3, this combination will not work for w
 
 2. Release the **left** button first to enter Bootloader Mode (firmware upload/serial debug).
 
+(Now upload your program, I think)
+
 3. Release the **right** button first to reset the Watchy.
