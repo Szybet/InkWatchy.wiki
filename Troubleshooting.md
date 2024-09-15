@@ -23,3 +23,10 @@
 ### Or like this?
 ![image](https://github.com/Szybet/InkWatchy/assets/53944559/a0d4a893-ba7a-4610-855c-8cce9a6ffcf5)
 - Your littlefs filesystem is corrupted / not uploaded / failed to mount. What have you done?... Follow the wiki again, you probably skipped one step, or look at the logs when generating resources.
+
+### Maybe like this?
+![image](https://github.com/user-attachments/assets/8547da9d-9cb2-468a-b121-6d88c8eabd7a)
+
+(Grey color, kind of)
+
+You are very unlucky, well anyway uncomment `-D SCREEN_PARTIAL_GREY_WORKAROUND=1` in `platformio.ini`. **This is an experimental fix, while I tested it many times, still, as this whole firmware, do it for your own risk**
