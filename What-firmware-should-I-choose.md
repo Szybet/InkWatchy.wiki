@@ -7,7 +7,7 @@ If you want to modify the firmware, have full control of it, read the code witho
 If you want to easily compile and forget about it firmware, or modify it a bit (your own watchface) using basic arduino functions, never look or modify the inside code, use it
 
 ## The default firmware
-No reasons to do it, Watchy GSR is where you should look at if inkwatchy is definitely not for you. If you still disagree, maybe look [here](https://shattereddisk.github.io/rickroll/rickroll.mp4) ;p
+No reasons to use it, Watchy GSR is where you should look at if inkwatchy is definitely not for you. If you still disagree, maybe look [here](https://shattereddisk.github.io/rickroll/rickroll.mp4) ;p
 
 * * *
 
