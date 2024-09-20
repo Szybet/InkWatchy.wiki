@@ -1,5 +1,4 @@
-# The TLDR what firmware should I choose
-
+# The TLDR
 ## InkWatchy:
 If you want to modify the firmware, have full control of it, read the code without getting a headache, use some unique features, have a good base for your own modifications, have a proper wiki (you are now on it!), use proper wrapping functions (for ui for example) to easily achieve various things, use it. Well the setup is more complicated, (but the wiki explains it all)
 
