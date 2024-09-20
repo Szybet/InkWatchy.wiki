@@ -27,3 +27,4 @@
 
 ## Other
   * ### [New Watchy owner?](./New-Watchy-user%3F)
+  * ### [Which firmware should I choose?](./What-firmware-should-I-choose)
