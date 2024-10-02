@@ -22,7 +22,7 @@
    - **Do not use docker desktop, ever.** Use the regular docker engine via the terminal
    - And docker buildx
 2. Install **Microsoft** visual studio code, and in it the [devcontainer](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension.
-3. Get the repo, you can follow this tutorial here: https://www.youtube.com/watch?v=ILJ4dfOL7zs
+3. Get the repo, you can follow this tutorial here: https://www.youtube.com/watch?v=ILJ4dfOL7zs (You can't just download the zip file, you need the whole github repo)
 4. Open the repo (Directly this folder, not a parent folder. You should directly see the folders that are seen [here](https://github.com/Szybet/InkWatchy) not a single folder and then those files / folders in it.) in vscode and re-open in in devcontainer, you can do that as you will be prompted or go to view -> command pallete -> and type reopen in devcontainer. Then select the "default" devcontainer configuration. This step will install all needed dependencies.
 - Make sure you are actually in the devcontainer, you should see this:
 
