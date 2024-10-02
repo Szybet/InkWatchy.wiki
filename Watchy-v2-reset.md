@@ -6,3 +6,4 @@ You can't reset the Watchy v2 with a button combination. You need to either:
 Keep in mind
 - Use a usb cable with data lines
 - Use a USB 2.0 connection (3.0 won't work)
+- You might need to install a driver if you are on windows, because it's 2024 and windows needs drivers for the chip CP2102 from 20 years ago. Use linux lol 
