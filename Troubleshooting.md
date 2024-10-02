@@ -29,4 +29,4 @@
 
 (Grey color, kind of)
 
-You are very unlucky, well anyway uncomment `-D SCREEN_PARTIAL_GREY_WORKAROUND=1` in `platformio.ini`. **This is an experimental fix, while I tested it many times, still, as this whole firmware, do it for your own risk**
+You are very unlucky, ~~well anyway uncomment `-D SCREEN_PARTIAL_GREY_WORKAROUND=1` in `platformio.ini`.~~ It's turned on at default now, try to disable it then? **This is an experimental fix, while I tested it many times, still, as this whole firmware, do it for your own risk**
