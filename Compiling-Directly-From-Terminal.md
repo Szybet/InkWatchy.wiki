@@ -4,7 +4,7 @@ This method is less supported and managed by [Saiyaken-PHOENIX](https://github.c
 ***
 
 # InkWatchy Compilation through Terminal  
-  `:Updated as of InkWatchy v0.4` 
+  `:Updated as of InkWatchy v0.5` 
   
   **This is by no means a definitive instruction set. This is built with Arch users in mind that has an extreme and unhealthy disdain for modern IDEs (Looking at YOU, Arduino IDE with Electrun and BS Code), think IDEs are bloat (Looking at YOU again Arduion IDE with Electrun and every other Electron-built thing in existence... Thanks, Google) and would rather reject modernity and return to Terminal.**
   
@@ -43,13 +43,12 @@ Next (And the reason I don't mess with Docker too often), insert this bit of cod
   
   **Make sure you're in the root of the InkWatchy repository**, either through cd or opening another terminal there.
 ```
-~ docker run --privileged \                                                                                                        
-  --mount type=bind,source=/dev/,target=/dev/,consistency=consistent \
-  --mount type=bind,source=$(pwd)/.platformio/,target=/root/.platformio/,consistency=consistent \                                                                                                      
-  --mount type=bind,source=$(pwd)/.esp-idf/esp-idf/,target=/root/esp-idf/,consistency=consistent \                                                                                                             
-  --mount type=bind,source=$(pwd)/.esp-idf/espressif/,target=/root/.espressif/,consistency=consistent \
-  --mount type=bind,source=$(pwd)/,target=/workspaces/InkWatchy/,consistency=consistent \
-  -it [ImageTag/ImageID] /bin/sh
+~ docker run --privileged \
+--mount type=bind,source=/dev/,target=/dev/,consistency=consistent \
+--mount type=bind,source=$(pwd)/.platformio/,target=/root/.platformio/,consistency=consistent \
+--mount type=bind,source=$(pwd)/.esp-idf/espressif/,target=/root/.espressif/,consistency=consistent \
+--mount type=bind,source=$(pwd)/,target=/workspaces/InkWatchy/,consistency=consistent \
+-it [ImageTag/ImageID] /bin/sh
   
   ```
  
