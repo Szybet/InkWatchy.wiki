@@ -1,4 +1,4 @@
-If you disagree, or think something is missing, feel free to contact me and contribute to this page, it was written at 2 am, it's not really objective
+If you disagree, or think something is missing, feel free to contact me and contribute to this page, it was written at 2 am, it's not really objective or well written
 # The TLDR
 ## InkWatchy:
 If you want to modify the firmware, have full control of it, read the code without getting a headache, use some unique features, have a good base for your own modifications, have a proper wiki (you are now on it!), use proper wrapping functions (for ui for example) to easily achieve various things, use it. Well the setup is more complicated, (but the wiki explains it all)
@@ -17,7 +17,7 @@ No reasons to use it, Watchy GSR is where you should look at if inkwatchy is def
 
 ### The rest of the wiki explains why I dislike other firmwares
 
-You may have found me calling other firmwares bad or shitty, this is a small wiki page that explains my stance. 
+You may have found me calling other firmwares bad, this is a small wiki page that explains my stance. 
 
 ### CLARIFICATION
 use what you want, use what you like, I don't force you, I don't force anyone, It's just my opinion. I love the watchy and the idea behind it, I just hate looking at other people struggling with coding it and giving up on the watchy because other firmwares are "bad or shitty". That's why I push on using some proper ones, better experience, happier people, project growing, happier me.
