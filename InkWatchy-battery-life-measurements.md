@@ -1,3 +1,8 @@
+## Table of contents
+- [General InkWatchy measurements](#general-inkwatchy-measurements)
+- [TinyWatchy and InkWatchy explanation](#tinywatchy-and-inkwatchy-explanation)
+
+## General InkWatchy measurements
 To eliminate all battery life related issues, or "It's just the design bro, trust me bro InkWatchy battery life won't last long bro" discussions, this higly accurate and complicated report will put the end to my misery.
 
 Some notes about the experiment I performed:
@@ -49,4 +54,24 @@ What about a big battery?
 ![image](https://github.com/user-attachments/assets/82277afd-eabd-4a97-b7d0-84c460ac7998)
 
 This is a cool calculator, try it out for yourself: https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-battery-life
+
+## TinyWatchy and InkWatchy explanation
+After some situations we decided to create this point of wiki to stop explaining each other again and again, this is a TLDR that both me and Michal agreed on:
+
+tinywatchy does not wake up every minute like inkwatchy, but instead uses double tap gesture to wake up which saves power. And while using the firmware inkwatchy can use more power due to more complicated features being present. inkwatchy also doesn't count steps like tinywatchy does. 
+
+inkwatchy has option to wake up manually using button, it's labelled as "Wake up disabled" under power settings, in which case they'll use same amount of power unless you use inkwatchy's more hungry features
+***
+A bit more precise TLDR:
+
+the big difference is because tinywatchy at default doesn't wake up every minute, it wakes up from gestures and then updates time
+
+inkwatchy has such option to do that when clicking a button, it's labelled as "Wake up disabled" under power settings
+
+Longer explanation:
+
+It depends, but yes, tinywatchy is more efficient but in general use case of checking time which is 90% of the use case it doesn't matter, but by interacting with the watchy tinywatchy is more efficient because of the complexity of features in inkwatchy it couldn't be done as efficient as tinywatchy. It's also worth nothing inkwatchy doesn't have accelerometer features, while tinywatchy optimised them a lot
+***
+A very *calm* conversation and a more technical explanation can be found [here](https://discord.com/channels/1255774901701312542/1255774901701312545/1295392099851571295)
+
 
