@@ -70,7 +70,7 @@ inkwatchy has such option to do that when clicking a button, it's labelled as "W
 
 Longer explanation:
 
-It depends, but yes, tinywatchy is more efficient but in general use case of checking time which is 90% of the use case it doesn't matter, but by interacting with the watchy tinywatchy is more efficient because of the complexity of features in inkwatchy it couldn't be done as efficient as tinywatchy. It's also worth nothing inkwatchy doesn't have accelerometer features, while tinywatchy optimised them a lot
+It depends, but yes, tinywatchy is more efficient but in general use case of checking time which is 90% of the use case it doesn't matter, but by interacting with the watchy tinywatchy is more efficient because of the complexity of features in inkwatchy it couldn't be done as efficient as tinywatchy. It's also worth noting inkwatchy doesn't have accelerometer features, while tinywatchy optimised them a lot
 ***
 A very *calm* conversation and a more technical explanation can be found [here](https://discord.com/channels/1255774901701312542/1255774901701312545/1295392099851571295)
 
