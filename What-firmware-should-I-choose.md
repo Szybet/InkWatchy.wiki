@@ -17,7 +17,7 @@ No reasons to use it, Watchy GSR is where you should look at if inkwatchy is def
 
 ### The rest of the wiki explains why I dislike other firmwares
 
-You may have found me calling other firmwares bad, this is a small wiki page that explains my stance. 
+You may have found me calling other (The default one and GSR) firmwares bad, this is a small wiki page that explains my stance. 
 
 ### CLARIFICATION
 use what you want, use what you like, I don't force you, I don't force anyone, It's just my opinion. I love the watchy and the idea behind it, I just hate looking at other people struggling with coding it and giving up on the watchy because other firmwares are "bad or shitty". That's why I push on using some proper ones, better experience, happier people, project growing, happier me.
