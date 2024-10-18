@@ -34,6 +34,7 @@ esptool.py write_flash 0x00000 demo-program.bin
 
 Now you should have a working demo. Further notes:
 - You need to create a hotspot with SSID `hotspot` and password `12345678` to sync the time in the demo. It can't be changed because [It requires recompilation for now](https://github.com/Szybet/InkWatchy/wiki/Basic-functionality#wifi-setup). 
+- The time zone might not be right, check [here](https://github.com/Szybet/InkWatchy/wiki/Basic-functionality) again, the demo is just to decide if it's worth for you to compile it manually
 - The password for the vault is `5`
 - The first boot may be a bit slower, max 10 seconds I think
 - Weather after syncing is for Hamburg in Germany, to set it to your location, you need to recompile
