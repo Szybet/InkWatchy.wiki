@@ -9,6 +9,14 @@ If you want to modify the firmware, have full control of it, read the code witho
 ## The default firmware
 No reasons to use it, Watchy GSR is where you should look at if inkwatchy is definitely not for you. If you still disagree, maybe look [here](https://shattereddisk.github.io/rickroll/rickroll.mp4) ;p
 
+Ok some folks didn't liked the rickroll apparently, here are the real reasons:
+- It's not mantained, SQFMI doesn't develop it further, some of it's features are still from the watchy v1 era, that shouldn't be used in watchy v3 era (like syncing time so often). Just look at the repo, many not closed issues and pull requests, still only arduino ide support etc.
+- It's code is bad, like chaos, no structure, it's blocking on major operations (wifi, bluetooth). Uses basic operations, no interrupts for example
+- For many people it won't even compile easily
+- No one uses it, no one helps with it. Everyone uses watchy gsr at this point
+
+Obviously, as I noted below in 3 paragraphs in detail, use what you want, do what you want, I just want to make sure you make the right decision for yourself
+
 * * *
 
 * * *
@@ -17,7 +25,7 @@ No reasons to use it, Watchy GSR is where you should look at if inkwatchy is def
 
 ### The rest of the wiki explains why I dislike other firmwares
 
-You may have found me calling other (The default one and GSR) firmwares bad, this is a small wiki page that explains my stance. 
+You may have found me calling other (The default one mostly) firmwares bad, this is a small wiki page that explains my stance. 
 
 ### CLARIFICATION
 use what you want, use what you like, I don't force you, I don't force anyone, It's just my opinion. I love the watchy and the idea behind it, I just hate looking at other people struggling with coding it and giving up on the watchy because other firmwares are "bad or shitty". That's why I push on using some proper ones, better experience, happier people, project growing, happier me.
