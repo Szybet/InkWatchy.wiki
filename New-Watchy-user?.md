@@ -17,6 +17,6 @@ Now, some key points:
    - In arduino IDE you need to select the proper platform, cpu etc. In platformio the developer manages that for you, limiting that you have done something wrong
    - A proper platformio setup will download exactly the version dependencies that the developer used at the time of writing the software, while arduino will at default download the latest ones, once again forcing the user to choose
    - And many other issues watchy users had that were mysteriously fixed by switching to platformio...
-- Here is the community drived *Atchy server, feel free to ask questions there: https://discord.gg/6PUmRXZRGD ;)
+- Here is the community driven *Atchy server, feel free to ask questions there: https://discord.gg/6PUmRXZRGD ;)
 
 Apart from this wiki, here are some more resources about the watchy: https://github.com/Szybet/WatchySourcingHub
