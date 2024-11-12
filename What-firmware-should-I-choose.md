@@ -1,10 +1,10 @@
 If you disagree, or think something is missing, feel free to contact me and contribute to this page, it was written at 2 am, it's not really objective or well written
 # The TLDR
-## InkWatchy:
-If you want to modify the firmware, have full control of it, read the code without getting a headache, use some unique features, have a good base for your own modifications, have a proper wiki (you are now on it!), use proper wrapping functions (for ui for example) to easily achieve various things, use it. Well the setup is more complicated, (but the wiki explains it all)
-
 ## Watchy GSR
 If you want to easily compile and forget about it firmware, or modify it a bit (your own watchface) using basic arduino functions, never look or modify the inside code, use it
+
+## InkWatchy:
+If you want to modify the firmware, have full control of it, read the code without getting a headache, use some unique features, have a good base for your own modifications, have a proper wiki (you are now on it!), use proper wrapping functions (for ui for example) to easily achieve various things, use it. Well the setup is more complicated, (but the wiki explains it all)
 
 ## The default firmware
 No reasons to use it, Watchy GSR is where you should look at if inkwatchy is definitely not for you. If you still disagree, maybe look [here](https://shattereddisk.github.io/rickroll/rickroll.mp4) ;p
