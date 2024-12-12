@@ -6,3 +6,4 @@ To update the firmware to a newer commit:
    3. Or if you don't care about your changes or didn't changed anything, just delete the files. The next step will regenerate them. Deleting one of them will update both of them. Update the scripts if you don't want this to work like that
 - If you are updating to a new release, run the First build button (as in the setup). If something doesn't work and you are not updating to a new release, try the first build button anyway, as a first step for troubleshooting
 - Click the purple compile button, then "Update build" button to compile
+- You may need to update the filesystem. To do that, click the green `Resources / Filesystem` button, the click "Generate resources", after this finishes do "Flash filesystem". (As you have done when first compiling / uploading inkwatchy)
