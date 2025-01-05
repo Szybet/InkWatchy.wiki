@@ -5,6 +5,7 @@
   * ### [Q&A](./Q&A)
 ## Less basic things
   * ### [Troubleshooting](./Troubleshooting)
+     * ### [Retrieve the coredump](./Retrieve-a-coredump)
   * ### [Updating the firmware](./Updating-the-firmware)
   * ### [Battery life](./InkWatchy-battery-life-measurements)
   * ### [Write your own app](./Write-your-own-app)
