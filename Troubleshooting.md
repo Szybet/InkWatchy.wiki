@@ -11,6 +11,7 @@
 - Set your dns to 1.1.1.1
 
 ### General troubleshooting / catching bugs / helping me improve the firmware guide
+- Did it crashed / panicked? [Get the coredump](https://github.com/Szybet/InkWatchy/wiki/Retrieve-a-coredump)
 - If you moved from one firmware to mine, consider erasing the flash fully first
 - If your firmware crashed, try retrieving the coredump. I have a tool for that in `resources/tools/other/tasks/taskerEsp.sh`
 - If you want to catch odd behavior, try to replicate it with logs enabled. Enable DEBUG option and PUT_LOGS_TO_SERIAL, PUT_LOGS_TO_FS to your will. you can retrieve logs from littlefs using the resource task.
