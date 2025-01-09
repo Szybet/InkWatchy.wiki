@@ -21,7 +21,7 @@
       - After flashing, you may need to refresh the page, reconnect (maybe in log mode this time) and reset the device yourself. If the website of your choice doesn't have a reset button, try another website or reset the device manually [(On the Watchy v3, there is a reset sequence)](https://github.com/Szybet/InkWatchy/wiki/Watchyv3%E2%80%90reset)
       - Here are the links, Try both of them, maybe one will work, but sometimes nothing worked. If so, go to the esptool method.
           - https://adafruit.github.io/Adafruit_WebSerial_ESPTool/
-          - https://github.com/espressif/esptool-js
+          - https://github.com/espressif/esptool-js direct link: https://espressif.github.io/esptool-js/
    - Esptool
       - Download esptool
           - On linux, download it from your distro repositories
