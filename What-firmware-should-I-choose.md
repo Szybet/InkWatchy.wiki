@@ -14,6 +14,7 @@ Ok some folks didn't liked the rickroll apparently, here are the real reasons:
 - It's code is bad, like chaos, no structure, it's blocking on major operations (wifi, bluetooth). Uses basic operations, no interrupts for example
 - For many people it won't even compile easily
 - No one uses it, no one helps with it. Everyone uses watchy gsr at this point
+- Documentation for it is lacking
 
 Obviously, as I noted below in 3 paragraphs in detail, use what you want, do what you want, I just want to make sure you make the right decision for yourself
 
