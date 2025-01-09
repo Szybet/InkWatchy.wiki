@@ -27,7 +27,7 @@
           - On linux, download it from your distro repositories
           - Standalone binaries, download for your platform and extract it https://github.com/espressif/esptool/releases
           - Or those instructions: https://docs.espressif.com/projects/esptool/en/latest/esp32/installation.html#installation
-      - Launch it (terminal) - the program binary should be in the same directory for this example:
+      - Launch it (terminal) - the program binary (The exe, `esptool.exe`, exe, EXE :D) should be in the same directory for this example:
 ```
 esptool.py write_flash 0x00000 demo-program.bin
 ```
