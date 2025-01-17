@@ -4,18 +4,19 @@
   * ### [Basic functionality and personalizing](./Basic-functionality)
   * ### [Q&A](./Q&A)
 ## Less basic things
+  * ### [Updating the firmware](./Updating-the-firmware)
   * ### [Troubleshooting](./Troubleshooting)
      * ### [Retrieve the coredump](./Retrieve-a-coredump)
-  * ### [Updating the firmware](./Updating-the-firmware)
   * ### [Battery life](./InkWatchy-battery-life-measurements)
-  * ### [Write your own app](./Write-your-own-app)
 
 <details>
   <summary><h2>Advanced (hard)</h2><br>use only if you know what you are doing</summary>
   
   * ### [Compiling Directly From Linux Terminal](./Compiling-Directly-From-Terminal)
   * ### [Compiling on Windows](./Compiling-on-Windows)
-  * ### [For developers](./For-developers)
+  * ### Coding things
+       * ### [Write your own app](./Write-your-own-app)
+       * ### [Write your own watchface](./Write-your-own-watchface)
 
 </details>
 
