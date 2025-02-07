@@ -33,8 +33,9 @@ ___
 
 Now that we're in the project root, run the following command to create the build image:
 ```shell
-docker buildx build resources/tools/other/compile/ --tag InkWatchy/main
+docker build resources/tools/other/compile/ --tag InkWatchy/main
 ```
+**if the step above didn't work**, maybe try the older method: `docker buildx build resources/tools/other/compile/ --tag InkWatchy/main`
 
 With the image created, run the following command to launch a container shell:
 ```shell
