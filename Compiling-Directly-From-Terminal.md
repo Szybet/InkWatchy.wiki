@@ -39,15 +39,16 @@ docker build resources/tools/other/compile/ --tag InkWatchy/main
 
 With the image created, run the following command to launch a container shell:
 ```shell
-docker run --privileged \
+docker run --privileged \ 
 --mount type=bind,source=/dev/,target=/dev/,consistency=consistent \
 --mount type=bind,source=$(pwd)/.platformio/,target=/root/.platformio/,consistency=consistent \
 --mount type=bind,source=$(pwd)/.esp-idf/espressif/,target=/root/.espressif/,consistency=consistent \
 --mount type=bind,source=$(pwd)/,target=/workspaces/InkWatchy/,consistency=consistent \
--it InkWatchy/main /bin/bash  
+--workdir /workspaces/InkWatchy/ \
+-it InkWatchy/main /bin/bash
 ```
 
-This should put you in an interactive shell. You should see something along the lines of `root@[identifier]:~#` as a prompt. You will need to be in this shell to complete the rest of the steps.
+This should put you in an interactive shell. You should see something along the lines of `root@[identifier]:/workspaces/InkWatchy#` as a prompt. You will need to be in this shell to complete the rest of the steps.
 
 > **NOTE:** You may type `exit` at any time to leave the container. When re-entering the container, go to the InkWatchy project directory and run the above command again.
 
@@ -76,12 +77,7 @@ Find your Watchy model in the table and run the corresponding command. The `ENVN
 ___
 ## 4. Compiling InkWatchy for the first time
 
-Enter the project workspace via the following command:
-```shell
-cd /workspaces/InkWatchy
-```
-
-And run the following command:
+Run the following command:
 ```shell
 PLATFORMIO_ENV_NAME=$ENVNAME ./resources/tools/other/tasks/taskerCompile.sh
 ```
