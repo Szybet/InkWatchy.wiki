@@ -39,7 +39,7 @@ docker build resources/tools/other/compile/ --tag InkWatchy/main
 
 With the image created, run the following command to launch a container shell:
 ```shell
-docker run --privileged \ 
+docker run --privileged \
 --mount type=bind,source=/dev/,target=/dev/,consistency=consistent \
 --mount type=bind,source=$(pwd)/.platformio/,target=/root/.platformio/,consistency=consistent \
 --mount type=bind,source=$(pwd)/.esp-idf/espressif/,target=/root/.espressif/,consistency=consistent \
