@@ -2,6 +2,7 @@
   * ### [Trying out the demo firmware](./Trying-out-the-demo-firmware)
   * ### [Official guide to compile and adjust](./Compiling-and-Adjusting-the-firmware)
   * ### [Basic functionality and personalizing](./Basic-functionality)
+     * ### [Watchfaces](./Watchfaces)
   * ### [Q&A](./Q&A)
 ## Less basic things
   * ### [Updating the firmware](./Updating-the-firmware)
