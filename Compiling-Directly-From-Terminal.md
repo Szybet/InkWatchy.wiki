@@ -41,8 +41,10 @@ With the image created, run the following command to launch a container shell:
 ```shell
 docker run --privileged \
 --mount type=bind,source=/dev/,target=/dev/,consistency=consistent \
---mount type=bind,source=$(pwd)/.platformio/,target=/root/.platformio/,consistency=consistent \
---mount type=bind,source=$(pwd)/.esp-idf/espressif/,target=/root/.espressif/,consistency=consistent \
+--mount type=bind,source=$(pwd)/.root/.platformio/,target=/root/.platformio/,consistency=consistent \
+--mount type=bind,source=$(pwd)/.root/.esp-idf/espressif/,target=/root/.espressif/,consistency=consistent \
+--mount type=bind,source=$(pwd)/.root/.cargo/,target=/root/.cargo/,consistency=consistent \
+--mount type=bind,source=$(pwd)/.root/.rustup/,target=/root/.rustup/,consistency=consistent \
 --mount type=bind,source=$(pwd)/,target=/workspaces/InkWatchy/,consistency=consistent \
 --workdir /workspaces/InkWatchy/ \
 -it InkWatchy/main /bin/bash
