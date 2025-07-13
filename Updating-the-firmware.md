@@ -1,5 +1,5 @@
 To update the firmware to a newer commit:
-- pull the repo obviously
+- pull the repo obviously (As in, git pull the latest changes, either via CLI or vscode UI)
 - Update your `config.h` and `confidential.h`. You have a few options:
    1. Click the purple compile button and then the "Auto update personal configs" button. It will try to update your configs automatically. It could fail, so if you encounter errors then you need to try the other methods and possibly repair what this step broke. It will take a while, a script magician could improve it :)
    2. Use a diff tool (or the one included with [vscode](https://vscode.one/diff-vscode/)) and update the files with the new values. The files you are looking to compare against are the template files, located at `src/defines/templates`. The names are reversed, so compare them accordingly.
