@@ -17,7 +17,7 @@ From now on the process will be called "Launch coredump"
 
 It will now download some things, it can take time, then it will fail
 
-2. Go to `resources/tools/other/debug/getCoreDump.sh` and follow the instructions on top of the file
+2. ~~Go to `resources/tools/other/debug/getCoreDump.sh` and follow the instructions on top of the file~~ **Not needed anymore**
 
 ### Retrieving it:
 1. Connect your watchy to your PC, make sure it's connected, it's seen
