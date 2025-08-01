@@ -13,6 +13,9 @@
 - You can compile it in the devcontainer but you can't flash it, you could figure out an external script with esptool to flash everything what's needed, but this work needs to be done and I don't have windows
 - If it's slow: https://forums.docker.com/t/configure-the-number-of-cpus-and-memory-used-by-docker-desktop-on-windows/138329/9
 
+## Note for Mac OS users:
+- https://github.com/Szybet/InkWatchy/issues/51#issuecomment-3135450347
+
 ## Pre-note about errors
 - **Don't worry about errors, warnings until they stop you from doing something.** VScode and platformio is just pity and checks too fast for things and gets confused
 - Don't worry about platformio not being able to configure or something, platformio is stupid
