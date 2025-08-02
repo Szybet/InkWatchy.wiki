@@ -1,4 +1,3 @@
-## Demo videos
 ### InkWatchy features, on video
 
 Notes:
