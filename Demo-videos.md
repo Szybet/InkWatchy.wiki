@@ -20,7 +20,7 @@ https://github.com/user-attachments/assets/a245db0b-9fea-4145-aaa0-1fe3ec1061aa
 
 ### Books
 
-### Alarms + pomodoro + quick
+### Alarms + pomodoro + quick alarms
 
 ### Vault
 
