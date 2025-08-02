@@ -1,4 +1,6 @@
 ## Demo videos
+### InkWatchy features, on video
+
 Notes:
 - Speed of the video, reactivity of the watchy is messed up because of recording of it
 - Recorded using https://github.com/Szybet/watchy-scom
