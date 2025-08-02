@@ -1,4 +1,5 @@
 ## Basic
+  * ### [Demo video previews](./Demo-videos)
   * ### [Trying out the demo firmware](./Trying-out-the-demo-firmware)
   * ### [Official guide to compile and adjust](./Compiling-and-Adjusting-the-firmware)
   * ### [Basic functionality and personalizing](./Basic-functionality)
