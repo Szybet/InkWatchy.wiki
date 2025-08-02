@@ -1,5 +1,11 @@
 Guide made by jbr929
 
+## Notes
+- If you get an error "Command not found" or something like that, you might need to execute all the commands found here, after "RUN" (Without the run): https://github.com/Szybet/InkWatchy/blob/master/resources/tools/other/compile/Dockerfile
+- If you still get those errors:
+    - You might want to follow the "compile directly in linux terminal" guide but in your wsl terminal, skipping the docker initialisation steps.
+    - If you still (so in the terminal) get errors about command not found (Like pio, cargo, rustup etc.) try this command, then try again: `export PATH="$PATH:$HOME/.platformio/penv/bin:$HOME/.cargo/bin"`
+
 ## Prerequisites
 Make sure you have WSL2 installed and running \
 https://learn.microsoft.com/en-us/windows/wsl/install \
