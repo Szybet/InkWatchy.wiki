@@ -1,3 +1,6 @@
+## Note
+Obiously this is outdated, constant updates and improvements will make those numbers better (not by a lot but hey), but probably not make it worse (not by a lot but hey) so this is just a very general overview
+
 ## Table of contents
 - [General InkWatchy measurements](#general-inkwatchy-measurements)
 - [TinyWatchy and InkWatchy explanation](#tinywatchy-and-inkwatchy-explanation)
