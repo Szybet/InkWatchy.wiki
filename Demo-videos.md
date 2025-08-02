@@ -12,6 +12,7 @@ look what the mouse shows and which button it clicked
 ### Games
 
 ### Video player
+https://github.com/user-attachments/assets/a245db0b-9fea-4145-aaa0-1fe3ec1061aa
 
 ### Weather
 
@@ -26,3 +27,4 @@ look what the mouse shows and which button it clicked
 ### Debug menus + power settings
 
 ### Baiky
+https://github.com/user-attachments/assets/e67d3c21-db73-433c-aead-379852403d0c
