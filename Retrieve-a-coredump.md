@@ -5,7 +5,7 @@ Notes:
 - Don't recompile / change config.h then recompile - You need the same build on your PC as on your device
 
 ### First setup:
-1. Click this button:
+1. Click this button (Or if you are in terminal only: `PLATFORMIO_ENV_NAME=$ENVNAME ./resources/tools/other/tasks/taskerDebug.sh`):
 
 ![image](https://github.com/user-attachments/assets/02d2621b-acec-4eb2-aa4a-7f071566b614)
 
