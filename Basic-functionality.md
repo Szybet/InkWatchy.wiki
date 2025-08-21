@@ -28,4 +28,18 @@ after that, put it into the device, just like the picture below
 You need to edit `confidential.h` longitude and latitude of your location, then reflash. You also need `WEATHER_INFO` in `config.h` enabled, but that's by default
 
 ### Enabling other features
-Read both `config.h` and `confidential.h` and enable / disable / modify the variables, then recompile
+Read both `config.h` and `confidential.h` (Those files appear after you follow the installation guide & flash it initially succesfully) (in `src/defines/`) and enable / disable / modify the variables, then recompile. Recompiling means clicking this button in the platformio bar below:
+
+<img width="475" height="69" alt="image" src="https://github.com/user-attachments/assets/77df0973-5398-4ad1-b7ed-0fd024603b05" />
+
+Then, flash it using this button
+
+<img width="473" height="68" alt="image" src="https://github.com/user-attachments/assets/00c91f1a-8756-4e42-9f7d-943664d58e32" />
+
+Now you may have noticed that some images / fonts / books / something might still be missing. Enabling some features might need regenerating resources (button 2) and flashing resources (button 3).
+
+<img width="1274" height="499" alt="image" src="https://github.com/user-attachments/assets/8a5958b8-40c0-4879-9f7c-6fc66fcc2e18" />
+
+### Recompiling & Reflashing firmware AND Regenerating & Reflashing resources/filesystem are 2 seperate steps, just one of them won't be enough to enable some features.
+
+***and no, you can't flash things just like you flashed the demo, the demo is a special binary, just don't***
