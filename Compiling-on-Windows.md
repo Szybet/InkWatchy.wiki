@@ -93,4 +93,9 @@ If your device is not found go back to Passthrough Usb Connection
 ![image](https://github.com/user-attachments/assets/0b00a5f8-d585-47f5-90fa-9d3f3e207427) \
 ![image](https://github.com/user-attachments/assets/4bf45bd8-4f09-4cfd-beb6-da900db4b8f2)
 
-11. Thats it, enjoy your inkwatchy and continue reading the wiki.
+11. Thats it, enjoy your inkwatchy
+
+## $${\color{red}Attention: \space To \space customise \space the \space firmware, \space enable \space features,}$$  
+## $${\color{red}follow \space this}$$ [wiki page](https://github.com/Szybet/InkWatchy/wiki/Basic-functionality) $${\color{red}also \space for \space sure \space read \space this}$$ [*important part*](https://github.com/Szybet/InkWatchy/wiki/Basic-functionality#enabling-other-features)
+
+Now continue to other wiki pages (on the bar on the right) for further guidance or contact me directly for questions
