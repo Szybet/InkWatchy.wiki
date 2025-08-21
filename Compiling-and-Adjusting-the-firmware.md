@@ -55,6 +55,7 @@ Then the "First build" button. It will setup everything and built it, after that
 
 Then "Flash filesystem" button
 
-## $${\color{red}Attention: \space To \space customise \space the \space firmware, \space enable \space features, \space follow \space this}$$ [wiki page](https://github.com/Szybet/InkWatchy/wiki/Basic-functionality) $${\color{red}also \space for \space sure \space read \space this}$$ [*important part*](https://github.com/Szybet/InkWatchy/wiki/Basic-functionality#enabling-other-features)
+## $${\color{red}Attention: \space To \space customise \space the \space firmware, \space enable \space features,}$$  
+## $${\color{red}follow \space this}$$ [wiki page](https://github.com/Szybet/InkWatchy/wiki/Basic-functionality) $${\color{red}also \space for \space sure \space read \space this}$$ [*important part*](https://github.com/Szybet/InkWatchy/wiki/Basic-functionality#enabling-other-features)
 
 Now continue to other wiki pages (on the bar on the right) for further guidance or contact me directly for questions
