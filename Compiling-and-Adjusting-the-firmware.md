@@ -55,7 +55,6 @@ Then the "First build" button. It will setup everything and built it, after that
 
 Then "Flash filesystem" button
 
-# Further adjusting
-To change / update / enable / disable some features you may need to re upload both the filesystem and the firmware. For example books, vault, images, fonts, watchface module images need re uploading the filesystem and the firmware too. Think of it like that, the firmware contains the logic and the filesystem contains the resources (as in data) for that logic to use.
+## $${\color{red}Attention: \space To \space customise \space the \space firmware, \space enable \space features, \space follow \space this}$$ [wiki page](https://github.com/Szybet/InkWatchy/wiki/Basic-functionality) $${\color{red}also \space for \space sure \space read \space this}$$ [*important part*](https://github.com/Szybet/InkWatchy/wiki/Basic-functionality#enabling-other-features)
 
-Now continue to other wiki pages for further guidance or contact me directly for questions
+Now continue to other wiki pages (on the bar on the right) for further guidance or contact me directly for questions
