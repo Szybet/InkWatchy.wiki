@@ -18,6 +18,13 @@
 
 ![image](https://github.com/user-attachments/assets/9617a49b-3eed-4aa2-b5ca-916f84104b26)
 
+### Domain
+- Contributed by [DomainOfThePublic](https://github.com/DomainOfThePublic)
+- Spin-off of the InkField watchface
+- Interactive, supports watchface modules (on the bottom)
+
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/f906a66c-9f39-4e83-a345-8d97b7e03b08" />
+
 #### Shades
 - Made by Szybet
 - A minimal example of the `wfmOne` watchface manager, for reference for other watchface creators
