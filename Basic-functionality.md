@@ -7,7 +7,10 @@ Look at the video, you will figure out the rest. You can configure watchface mod
 At default, InkWatchy will try to ques the timezone when syncing with wifi. It may not be accurate, so you may need to set it manually. Go to `config.h` to the timezone section to edit it, then reflash. Read it carefully, because you may need to set the POSIX format instead of OLSON.
 
 ### Wifi setup & Turning on wifi
-Go to `src/defines/confidential.h` and in `WIFI_SSIDX` and `WIFI_PASSX` put your wifi name and password. You can use many wifi network, up to 10. At default, both in demo and when recompiling the firmware your watchy will connect to a wifi network named `hotspot` with password `12345678`. Remember the watchy supports only 2.4Ghz wifi's. Sometimes 2.4Ghz wifi's are described as "compatibility" mode.
+Go to `src/defines/confidential.h` and in `STATIC_WIFI_CRED wifi_credential1 = {.ssid = "", .password = ""};
+` put your wifi name and password. You can use many wifi network (Just put them in other wifi_credential lines), up to 10. At default, both in demo and when recompiling the firmware your watchy will connect to a wifi network named `hotspot` with password `12345678`. Remember the watchy supports only 2.4Ghz wifi's. Sometimes 2.4Ghz wifi's are described as "compatibility" mode.
+
+Also, `wifiQuickCred` is something entirely different, ignore those
 
 After that, input other confidential values as open weather key, coin lib key etc. After that, flash your device
 
