@@ -33,7 +33,7 @@
 
 - If nothing appears on the taskbar bellow (There should be colorful buttons from me and some icons from platformio), make sure vscode extensions are installed, the list is [here](https://github.com/Szybet/InkWatchy/blob/master/.devcontainer/default/devcontainer.json#L5). It can take a while to install them, or you need to trigger it yourself. A little tutorial on that [here](https://code.visualstudio.com/docs/editor/extension-marketplace)
 - Don't do anything until the platformio notification on the right bottom side disappears.
-5. Select your platformio environment for your device, like that:
+5. Select your platformio environment for your device, like that (It's on the bottom panel, will appear when platformio extension is installed):
 
 ![image](https://github.com/Szybet/InkWatchy/assets/53944559/1bdb9dae-6f0d-4f51-bb21-b1676033bb37)
 
