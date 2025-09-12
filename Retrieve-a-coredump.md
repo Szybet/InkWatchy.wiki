@@ -2,7 +2,7 @@ Coredump is the optional info saved on an esp32 of the latest crash. Luckly InkW
 
 Notes:
 - You don't need a debug build for this to work
-- Don't recompile / change config.h then recompile - You need the same build on your PC as on your device
+- # Don't recompile / change config.h then recompile - You need the same build on your PC as on your device
 
 ### First setup:
 1. Click this button (Or if you are in terminal only: `PLATFORMIO_ENV_NAME=$ENVNAME ./resources/tools/other/tasks/taskerDebug.sh`):
