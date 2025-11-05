@@ -95,8 +95,9 @@ Plug your Watchy into your computer via USB. Make sure the connection between yo
 
 Once you're ready to upload the firmware, run the following command:
 ```shell
-pio run -t upload -e $ENVNAME
+~/.platformio/penv/bin/pio run -t upload -e $ENVNAME
 ```
+(Yes, pio is not in PATH, it can't be, stupid python, idk the proper fix, whatever)
 
 After the upload completes, the InkWatchy firmware will be present on your Watchy. To exit bootloader mode, once again hold the two top buttons for 5 seconds, then release the one on the **right** before releasing the other.
 
@@ -123,7 +124,7 @@ ___
 After configuring the code to your liking, you can rebuild and re-upload the firmware via the following two commands:
 
 ```shell
-pio run -e $ENVNAME
+~/.platformio/penv/bin/pio run -e $ENVNAME
 
-pio run -t upload -e $ENVNAME
+~/.platformio/penv/bin/pio run -t upload -e $ENVNAME
 ```
