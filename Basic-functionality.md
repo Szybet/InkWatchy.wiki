@@ -16,6 +16,8 @@ After that, input other confidential values as open weather key, coin lib key et
 
 to trigger syncing, dependent on your configuration in `config.h` (Not ON at default) connect your watchy to USB power. It will automatically sync after it detects it's charging, it can take a few seconds. Otherwise, trigger the sync manually like that:
 
+(go to Menu > settings > wifi, then hit bottom left / menu button to open the wifi options. Set to On)
+
 [Kooha-2024-04-29-22-26-22.webm](https://github.com/Szybet/InkWatchy/assets/53944559/587a32ee-4f8d-49fa-a352-f2329c4aa6be)
 
 ### Enabling books and vault
