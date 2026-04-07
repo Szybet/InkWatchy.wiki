@@ -19,6 +19,9 @@ https://github.com/user-attachments/assets/9b28f83c-b2a2-4f38-a012-417cc40b89f3
 ### Baiky
 https://github.com/user-attachments/assets/e67d3c21-db73-433c-aead-379852403d0c
 
+### Notes, BLE keyboard
+https://github.com/user-attachments/assets/3c963b5b-9361-4d0b-a626-31e5c3141d1e
+
 ### Weather
 https://github.com/user-attachments/assets/4c769d04-e4a1-461b-b557-fb37d3e0c90d
 
