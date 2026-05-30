@@ -1,4 +1,3 @@
-### How did it happen that you don't know what you ordered? Anyway...
 The TLDR:
 - If you oldered from from mauser, it's a Watchy v3
 - If from aliexpress, it's a Watchy v2
