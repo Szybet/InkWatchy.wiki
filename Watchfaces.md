@@ -25,6 +25,28 @@
 
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/f906a66c-9f39-4e83-a345-8d97b7e03b08" />
 
+### Terrain
+- Designed by offseteyebrow, coded by Szybet
+- Supports watchface modules
+- First citizen for yatchy lp core: A whole custom font designed for it, then ported back to inkwatchy (which means the change is barely visible) 
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/2dcffdb3-ff0d-4131-8684-9852d76670d5" />
+
+### Orbital
+- By [defaltastra](https://github.com/defaltastra) based on the original orbital watchface
+- Explanation of the watchface:
+  * Minute Ring: outermost, tracks 0-60 minutes clockwise
+  * Hour Ring: second out, tracks 0-24 hours clockwise, hits 12:00 PM at the bottom (6 o'clock position)
+  * Night-Time Indicator: thin arc marking the span between sunset and sunrise
+  * Day Ring: third out, tracks current day of month
+  * Month Ring: innermost, tracks current month of year
+
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/f7afbc59-5267-491b-a630-593d906927ec" />
+
+### Station
+- Made by Szybet
+- Simple, visible from the distance, when your watchy becoms a stationary clock, bottom bar is battery
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/400fd3ab-82fe-432d-89b0-cbdeb7f79676" />
+
 #### Shades
 - Made by Szybet
 - A minimal example of the `wfmOne` watchface manager, for reference for other watchface creators
