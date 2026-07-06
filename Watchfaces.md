@@ -42,6 +42,11 @@
 
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/f7afbc59-5267-491b-a630-593d906927ec" />
 
+### Dosy
+- Contributed by [whdlgp](https://github.com/whdlgp)
+
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/eaca78b9-157f-4a10-95be-5649e12a60d6" />
+
 ### Station
 - Made by Szybet
 - Simple, visible from the distance, when your watchy becoms a stationary clock, bottom bar is battery
